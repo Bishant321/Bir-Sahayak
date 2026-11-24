@@ -83,6 +83,7 @@ def git_state():
 def train(config_path=None):
     started = time.perf_counter()
     config = read_config(config_path)
+    source_git = git_state()
     seed = config["training"]["seed"]
     random.seed(seed)
     np.random.seed(seed)
@@ -168,12 +169,15 @@ def train(config_path=None):
                 "dataset_sha256": hashlib.sha256(raw).hexdigest(),
                 "source_sha256": {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
                                   for p in sorted((ROOT / "src").rglob("*.py"))},
-                "git": git_state(), "python": platform.python_version(), "device": "cpu",
+                "git": source_git, "python": platform.python_version(), "device": "cpu",
+                "hardware": {"os": platform.platform(), "machine": platform.machine(),
+                             "cuda_version": torch.version.cuda, "cuda_available": torch.cuda.is_available(),
+                             "mps_available": torch.backends.mps.is_available(), "torch_threads": torch.get_num_threads()},
                 "packages": {p: importlib.metadata.version(p) for p in ["torch", "scikit-learn", "numpy", "pandas", "PyYAML"]},
                 "partition_sizes": {name: len(indices) for name, indices in partitions.items()},
                 "split_policy": "Stratified merchant-group holdout; group-disjoint train/validation/test; preprocessing fitted on train only.",
                 "feature_policy": "Description-only character TF-IDF; reference category and merchant_group are never features.",
-                "limitations": "400 synthetic examples generated from category-specific phrase templates. Merchants are held out, but phrase templates are shared. Scores do not establish real-bank accuracy. No real transactions, live bank integration, speech or physical gadget tested.",
+                "limitations": "400 synthetic examples generated from category-specific phrase templates. Merchants are held out, but phrase templates are shared. Scores do not establish real-bank accuracy. This training run does not evaluate speech, real transactions, live bank integration or a physical gadget.",
                 "duration_seconds": round(time.perf_counter() - started, 3)}
     payload = {"run_id": run_id, "test_results": results, "review_policy": review}
     for target in [directory, run_directory]:
