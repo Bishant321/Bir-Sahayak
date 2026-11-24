@@ -106,6 +106,16 @@ The old app and its evaluation records are preserved in the workspace archive, w
 
 The report, original contribution, future usability study and final marking requirements still need the student's own attention. See `docs/AI_USE_DISCLOSURE.md`; no participant or hardware results are fabricated. This implementation does not automatically commit or push files to GitHub.
 
+## Assessment preparation and repeatable experiments
+
+The supplied final brief requires portfolio documentation, a reflection of up to 1,200 words (or a 7–8 minute video), an official AI declaration and supporting evidence, due **18 December 2026 at 15:00 GMT**. GitHub is supporting evidence; submission is through myUCA/Turnitin. See [assessment checklist](docs/ASSESSMENT_CHECKLIST.md), [portfolio draft](docs/PORTFOLIO_DRAFT.md), [reflection guide](docs/REFLECTION_GUIDE.md), [model card](MODEL_CARD.md) and [data card](DATA_CARD.md). Drafts are not ready to submit and do not substitute for personal reflection or the official declaration.
+
+Run `python src/run_seed_study.py` for training seeds 21, 42 and 84, with the data split held fixed. Each invocation creates a dated study, appends real experiments to the log, and leaves `models/` unchanged. [Measured verification](experiments/ASSESSMENT_VERIFICATION.md) records 45 passing tests in a fresh checkout/new environment on the development Mac; a different-machine test remains outstanding.
+
+For a fresh setup, clone this repository, create/activate a venv as above, install with `python -m pip install -r requirements-lock.txt`, then run `python -m pip check`, `python -m pytest -q`, and `streamlit run app.py`. The pinned lock was verified on macOS ARM64/Python 3.14.3; it is not a universal platform lock.
+
+PDF export is optional and separate from running the app: create a documentation venv, install `requirements-docs.txt`, then run `python scripts/export_assessment.py`. It writes clearly labelled documentation, reflection-guide and checklist PDFs to `dist/assessment/`. It does not generate a personal reflection or an official AI declaration. Final filenames need the student's surname and ID. The portfolio export includes the measured verification appendix.
+
 ## Implementation references
 
 - [PyTorch cross-entropy loss](https://docs.pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html) for learning from class labels and logits.

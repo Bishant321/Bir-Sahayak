@@ -1,0 +1,133 @@
+{
+  "training_seeds": [
+    21,
+    42,
+    84
+  ],
+  "dataset_sha256": "8e15a7eea113d27d086406cb03ce2267049b9c06a99dc08474f4b37d7a4bef78",
+  "split_sha256": "7ef2a533bf298b23c56dd6b8c3446569a8ff2eb6907f0ecbfe2c35f74c8d4646",
+  "run_ids": [
+    "20261124T144717709632Z-seed21",
+    "20261124T144719270506Z-seed42",
+    "20261124T144720249577Z-seed84"
+  ],
+  "results": {
+    "majority": {
+      "accuracy": {
+        "mean": 0.2,
+        "sample_std": 0.0,
+        "values": [
+          0.2,
+          0.2,
+          0.2
+        ]
+      },
+      "precision_macro": {
+        "mean": 0.04,
+        "sample_std": 0.0,
+        "values": [
+          0.04,
+          0.04,
+          0.04
+        ]
+      },
+      "recall_macro": {
+        "mean": 0.2,
+        "sample_std": 0.0,
+        "values": [
+          0.2,
+          0.2,
+          0.2
+        ]
+      },
+      "f1_macro": {
+        "mean": 0.06666666666666667,
+        "sample_std": 0.0,
+        "values": [
+          0.06666666666666667,
+          0.06666666666666667,
+          0.06666666666666667
+        ]
+      }
+    },
+    "logistic_regression": {
+      "accuracy": {
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "precision_macro": {
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "recall_macro": {
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "f1_macro": {
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "pytorch_mlp": {
+      "accuracy": {
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "precision_macro": {
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "recall_macro": {
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "f1_macro": {
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "interpretation": "Variability across training seeds on one fixed synthetic split; not a confidence interval or independent real-world evaluation. No seed is selected using test scores.",
+  "study_id": "20261124T144710466279Z",
+  "selected_model_unchanged": true
+}

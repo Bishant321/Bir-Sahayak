@@ -1,0 +1,81 @@
+transaction_id,description,category,predicted_category,model_score,needs_review
+SB00293,Vodafone monthly service bill,bills,bills,0.9986393,False
+SB00118,Northern Rail return travel ticket,transport,transport,0.9985948,False
+SB00047,Asda weekly food basket,groceries,groceries,0.99746823,False
+SB00051,Coop fresh fruit and veg,groceries,groceries,0.99329716,False
+SB00337,Cineworld cinema tickets,entertainment,entertainment,0.996651,False
+SB00163,Primark student supplies,shopping,shopping,0.99272835,False
+SB00350,Spotify music subscription,entertainment,entertainment,0.99795073,False
+SB00161,Primark clothes purchase,shopping,shopping,0.99418443,False
+SB00347,Spotify games purchase,entertainment,entertainment,0.98038596,False
+SB00120,Northern Rail rail travel,transport,transport,0.9846432,False
+SB00049,Coop weekly groceries,groceries,groceries,0.9982734,False
+SB00253,British Gas monthly service bill,bills,bills,0.99880433,False
+SB00165,Primark new shoes,shopping,shopping,0.98448735,False
+SB00292,Vodafone household utilities,bills,bills,0.9979978,False
+SB00341,Cineworld movie night,entertainment,entertainment,0.99614966,False
+SB00152,Metro Travel rail travel,transport,transport,0.9939559,False
+SB00052,Coop bread milk and eggs,groceries,groceries,0.99489564,False
+SB00294,Vodafone energy or broadband bill,bills,bills,0.997156,False
+SB00338,Cineworld streaming subscription,entertainment,entertainment,0.99923205,False
+SB00255,British Gas utilities direct debit,bills,bills,0.99888533,False
+SB00150,Metro Travel return travel ticket,transport,transport,0.99814534,False
+SB00291,Vodafone direct debit bill,bills,bills,0.9970951,False
+SB00119,Northern Rail student bus pass,transport,transport,0.9955686,False
+SB00041,Asda weekly groceries,groceries,groceries,0.99840987,False
+SB00352,Spotify entertainment subscription,entertainment,entertainment,0.9996289,False
+SB00054,Coop food essentials,groceries,groceries,0.9971726,False
+SB00351,Spotify leisure tickets,entertainment,entertainment,0.99530953,False
+SB00146,Metro Travel train fare,transport,transport,0.99831665,False
+SB00235,Campus Store student supplies,shopping,shopping,0.96291053,False
+SB00114,Northern Rail train fare,transport,transport,0.9947173,False
+SB00116,Northern Rail transport journey,transport,transport,0.9984353,False
+SB00145,Metro Travel bus ticket,transport,transport,0.9979942,False
+SB00162,Primark shopping order,shopping,shopping,0.9955621,False
+SB00148,Metro Travel transport journey,transport,transport,0.99929225,False
+SB00349,Spotify movie night,entertainment,entertainment,0.9925207,False
+SB00234,Campus Store shopping order,shopping,shopping,0.97385615,False
+SB00113,Northern Rail bus ticket,transport,transport,0.99231154,False
+SB00345,Spotify cinema tickets,entertainment,entertainment,0.9974362,False
+SB00147,Metro Travel travel pass,transport,transport,0.9961201,False
+SB00164,Primark retail purchase,shopping,shopping,0.9889951,False
+SB00046,Asda food essentials,groceries,groceries,0.99728596,False
+SB00256,British Gas household bill payment,bills,bills,0.99885917,False
+SB00050,Coop food shop,groceries,groceries,0.97838914,False
+SB00344,Cineworld entertainment subscription,entertainment,entertainment,0.9997706,False
+SB00117,Northern Rail commute fare,transport,transport,0.99762255,False
+SB00149,Metro Travel commute fare,transport,transport,0.999172,False
+SB00151,Metro Travel student bus pass,transport,transport,0.99884135,False
+SB00048,Asda groceries top up,groceries,groceries,0.9969162,False
+SB00252,British Gas household utilities,bills,bills,0.99809057,False
+SB00296,Vodafone household bill payment,bills,bills,0.99868006,False
+SB00044,Asda bread milk and eggs,groceries,groceries,0.99490947,False
+SB00250,British Gas utility payment,bills,bills,0.9964463,False
+SB00167,Primark online shopping,shopping,shopping,0.9965312,False
+SB00254,British Gas energy or broadband bill,bills,bills,0.9973218,False
+SB00238,Campus Store books and stationery,shopping,shopping,0.9826596,False
+SB00045,Asda supermarket groceries,groceries,groceries,0.99784946,False
+SB00166,Primark books and stationery,shopping,shopping,0.99596834,False
+SB00339,Cineworld games purchase,entertainment,entertainment,0.98978627,False
+SB00346,Spotify streaming subscription,entertainment,entertainment,0.99871504,False
+SB00236,Campus Store retail purchase,shopping,shopping,0.9347813,False
+SB00055,Coop weekly food basket,groceries,groceries,0.99726593,False
+SB00251,British Gas direct debit bill,bills,bills,0.9973929,False
+SB00290,Vodafone utility payment,bills,bills,0.99596417,False
+SB00053,Coop supermarket groceries,groceries,groceries,0.9978124,False
+SB00295,Vodafone utilities direct debit,bills,bills,0.9988539,False
+SB00056,Coop groceries top up,groceries,groceries,0.9959383,False
+SB00342,Cineworld music subscription,entertainment,entertainment,0.9987966,False
+SB00239,Campus Store online shopping,shopping,shopping,0.98290133,False
+SB00115,Northern Rail travel pass,transport,transport,0.9983164,False
+SB00042,Asda food shop,groceries,groceries,0.98470193,False
+SB00233,Campus Store clothes purchase,shopping,shopping,0.96446997,False
+SB00168,Primark clothing order,shopping,shopping,0.9964161,False
+SB00237,Campus Store new shoes,shopping,shopping,0.88958323,False
+SB00043,Asda fresh fruit and veg,groceries,groceries,0.993131,False
+SB00340,Cineworld entertainment booking,entertainment,entertainment,0.99855655,False
+SB00289,Vodafone monthly bill,bills,bills,0.9960879,False
+SB00240,Campus Store clothing order,shopping,shopping,0.98144794,False
+SB00348,Spotify entertainment booking,entertainment,entertainment,0.9974987,False
+SB00343,Cineworld leisure tickets,entertainment,entertainment,0.99769396,False
+SB00249,British Gas monthly bill,bills,bills,0.9964832,False

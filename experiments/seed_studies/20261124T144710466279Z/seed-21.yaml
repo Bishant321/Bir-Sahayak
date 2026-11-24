@@ -1,0 +1,26 @@
+project: StudentBank AI
+data:
+  path: data/sample_transactions.csv
+  seed: 42
+  test_fraction: 0.2
+  validation_fraction: 0.2
+features:
+  analyzer: char_wb
+  ngram_range:
+  - 3
+  - 5
+  max_features: 2000
+  lowercase: true
+training:
+  seed: 21
+  hidden_size: 64
+  dropout: 0.15
+  learning_rate: 0.003
+  epochs: 40
+  batch_size: 32
+  patience: 8
+inference:
+  review_threshold: 0.6
+paths:
+  model_directory: experiments/seed_studies/20261124T144710466279Z/seed-21
+  experiment_directory: experiments/seed_studies/20261124T144710466279Z/runs

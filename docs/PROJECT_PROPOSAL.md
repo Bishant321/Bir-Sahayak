@@ -36,10 +36,10 @@ Test on independently authored descriptions and inspect ambiguous merchants, abb
 
 | Supplied material | Evidence in this project |
 | --- | --- |
-| Workshop 1 | CSV exploration and charts; structured source code. Student still needs honest Git commits and portfolio evidence. |
+| Workshop 1 | CSV exploration and charts; structured source code; Git commits and GitHub repository. Personal creative-process evidence still needs development. |
 | Workshop 2 | Preprocessing fitted only on training data; trained baseline comparisons; accuracy, precision, recall, F1 and confusion matrices. |
 | Week 7 framework workshop | PyTorch training, YAML configuration, pinned dependencies and CSV experiment log. |
 | Week 7 NLP/interaction material | Clear system role, model/version documentation, transparent scores, human review and future interaction testing. |
 | Project report template | Proposal and technical evidence can support the report; completed background research, critical reflection, bibliography and authorship account remain to be written. |
 
-No complete final assessment brief or marking rubric was supplied. Do not invent assessment weights or claim that these workshop mappings alone guarantee compliance.
+The final assessment brief was supplied on 24 November 2026. It requires structured documentation, a reflection of up to 1,200 words or a 7–8 minute video, an AI declaration and supporting evidence, due 18 December 2026 at 15:00 GMT. See `ASSESSMENT_CHECKLIST.md` for the evidence map. The separate Module Assessment Rubric has not been supplied; workshop mappings and software completion do not guarantee a grade.

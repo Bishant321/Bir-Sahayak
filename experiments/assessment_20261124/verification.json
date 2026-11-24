@@ -1,0 +1,50 @@
+{
+  "source_revision": "b1a55e370f540dd93a034799a8de452d995e4c7a",
+  "checkout_method": "git clone --no-hardlinks of local committed repository",
+  "clean_checkout_before_checks": true,
+  "python": "3.14.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit-Mach-O",
+  "environment": "New venv, installed from requirements-lock.txt; no system-site-packages",
+  "lock_sha256": "bfdaa09d129677b44ed7ff9a4af4055e9c5a062c45939cd62e42f7cbc03cf7e2",
+  "checks": [
+    {
+      "check": "dependency_check",
+      "arguments": [
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.568
+    },
+    {
+      "check": "tests",
+      "arguments": [
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 9.469
+    },
+    {
+      "check": "predict",
+      "arguments": [
+        "src/predict.py",
+        "Tesco weekly groceries"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 5.001
+    },
+    {
+      "check": "seed_study",
+      "arguments": [
+        "src/run_seed_study.py"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 15.197
+    }
+  ],
+  "second_machine_tested": false,
+  "audible_playback_tested": false
+}

@@ -63,3 +63,9 @@ At the user's request, reran training with unchanged configuration: `20261120T17
 After retraining, all **41 tests passed in 5.25 seconds**. The single-description CLI predicted groceries for “Tesco weekly groceries” (99.8% uncalibrated score). The batch CLI processed 400 transactions and exported `dist/studentbank_classified.csv`, with exact total £22,082.25. The local dashboard's page and health endpoint both returned HTTP 200 on port 8502, and the dashboard was opened in the default browser.
 
 Offline speech generation also completed: the updated `dist/studentbank_summary.wav` contains 504,430 frames at 22,050 Hz (22.88 seconds). `voice_verification.json` now identifies the new model run. No audible delivery or Raspberry Pi test was claimed. The starter ZIP was refreshed with the new run and current source.
+
+## 24 November 2026 — assessment and reproducibility revision
+
+The supplied final assessment brief requires structured portfolio documentation, a reflection or video, an AI declaration and supporting evidence. Added a traceable portfolio draft, reflection guide, model/data cards, an evaluation protocol and an evidence checklist. Research reviewed at this point is explicitly identified as later contextual work rather than retroactively attributed to the original design.
+
+Committed experiment code as `b1a55e3`, then verified a fresh local clone in a new venv installed from the pinned lock. All 45 tests passed in 7.59 seconds; dependency checks and CLI prediction passed. Three training seeds (21/42/84) on a fixed split produced 1.000 ± 0.000 sample SD accuracy/macro F1 for both learned models. This supports repeatability on the artificial fixture, not real-world effectiveness. The selected dashboard model was preserved. See `ASSESSMENT_VERIFICATION.md` for actual run IDs, provenance and unresolved human/hardware checks.
