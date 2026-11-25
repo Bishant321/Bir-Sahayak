@@ -34,3 +34,24 @@ def test_seed_study_rejects_invalid_comparisons(tmp_path, change):
         (tmp_path / "42/split_manifest.csv").write_text("different split")
     with pytest.raises(ValueError):
         aggregate_runs(runs)
+
+
+@pytest.mark.parametrize("fails_on", [1, 2])
+def test_git_timeout_preserves_known_provenance(monkeypatch, fails_on):
+    import subprocess
+    from studentbank.training import git_state
+
+    calls = []
+
+    def stalled_git(command, **kwargs):
+        calls.append(command)
+        assert 0 < kwargs["timeout"] <= 5
+        if len(calls) == fails_on:
+            raise subprocess.TimeoutExpired(command, kwargs["timeout"])
+        return "known-revision\n"
+
+    monkeypatch.setattr(subprocess, "check_output", stalled_git)
+    state = git_state()
+    assert state["revision"] == ("known-revision" if fails_on == 2 else None)
+    assert state["working_tree_has_uncommitted_files"] is None
+    assert state["collection_error"] == "TimeoutExpired"

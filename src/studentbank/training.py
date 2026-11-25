@@ -72,12 +72,19 @@ def evaluate_predictions(expected, predicted):
 
 
 def git_state():
+    state = {"revision": None, "working_tree_has_uncommitted_files": None}
     try:
-        revision = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True, stderr=subprocess.DEVNULL).strip()
-        dirty = bool(subprocess.check_output(["git", "status", "--porcelain"], cwd=ROOT, text=True))
-        return {"revision": revision, "working_tree_has_uncommitted_files": dirty}
-    except (OSError, subprocess.CalledProcessError):
-        return {"revision": None, "working_tree_has_uncommitted_files": None}
+        state["revision"] = subprocess.check_output(
+            ["git", "rev-parse", "HEAD"], cwd=ROOT, text=True,
+            stderr=subprocess.DEVNULL, timeout=5).strip()
+        state["working_tree_has_uncommitted_files"] = bool(subprocess.check_output(
+            ["git", "--no-optional-locks", "status", "--porcelain"], cwd=ROOT,
+            text=True, stderr=subprocess.DEVNULL, timeout=5))
+    except (OSError, subprocess.CalledProcessError, subprocess.TimeoutExpired) as exc:
+        # Cloud-backed working trees can stall Git. Missing provenance is unknown,
+        # never a clean-tree claim; retain any revision already obtained.
+        state["collection_error"] = type(exc).__name__
+    return state
 
 
 def train(config_path=None):
