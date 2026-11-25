@@ -1,6 +1,10 @@
 """Export clearly labelled assessment drafts without inventing student evidence."""
 from html import escape
+import argparse
+import hashlib
+import json
 from pathlib import Path
+import re
 from xml.etree import ElementTree as ET
 
 import markdown
@@ -10,7 +14,7 @@ from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, PageBreak
+from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, PageBreak, Image
 
 ROOT = Path(__file__).resolve().parents[1]
 FONT_DIR = Path(reportlab.__file__).parent / "fonts"
@@ -85,15 +89,46 @@ def footer(canvas, doc):
 
 
 def main():
-    output = ROOT / "dist/assessment"
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--identity", type=Path, help="Local JSON with name, student_id and surname; outputs stay in ignored dist/submission.")
+    args = parser.parse_args()
+    identity = json.loads(args.identity.read_text()) if args.identity else None
+    if identity and (not identity.get("name") or not re.fullmatch(r"[A-Za-z_-]+", identity.get("surname", ""))
+                     or not re.fullmatch(r"\d+", str(identity.get("student_id", "")))):
+        raise ValueError("Identity needs a name, a filename-safe surname and a numeric student_id.")
+    output = ROOT / ("dist/submission" if identity else "dist/assessment")
     output.mkdir(parents=True, exist_ok=True)
     for source, filename in [("PORTFOLIO_DRAFT.md", "studentbank_documentation_DRAFT.pdf"),
+                             ("REFLECTION_DRAFT.md", "studentbank_reflection_DRAFT.pdf"),
+                             ("AI_DECLARATION_DRAFT.md", "studentbank_AI_supporting_statement.pdf"),
+                             ("REFLECTION_QA_DRAFT.md", "studentbank_reflection_QA.pdf"),
                              ("REFLECTION_GUIDE.md", "studentbank_reflection_GUIDE.pdf"),
-                             ("ASSESSMENT_CHECKLIST.md", "studentbank_assessment_checklist.pdf")]:
-        story = blocks((ROOT / "docs" / source).read_text())
+                             ("ASSESSMENT_CHECKLIST.md", "studentbank_assessment_checklist.pdf"),
+                             ("COURSEWORK_REVIEW.md", "studentbank_coursework_review.pdf")]:
+        text = (ROOT / "docs" / source).read_text()
+        if source == "REFLECTION_DRAFT.md" and len(text.split()) > 1200:
+            raise ValueError("Reflection source exceeds 1,200 words, including headings and references.")
+        details = (f"Student: {identity['name']} — Student ID: {identity['student_id']}" if identity
+                   else "Student details omitted from the public draft; personalised copies are generated locally.")
+        text = text.replace("{{STUDENT_DETAILS}}", details)
+        story = blocks(text)
+        if identity:
+            suffix = {"PORTFOLIO_DRAFT.md": "documentation", "REFLECTION_DRAFT.md": "reflection"}.get(source)
+            filename = f"{identity['surname']}_{identity['student_id']}_{suffix}.pdf" if suffix else filename
         evidence = ROOT / "experiments/ASSESSMENT_VERIFICATION.md"
         if source == "PORTFOLIO_DRAFT.md" and evidence.exists():
             story += [PageBreak()] + blocks(evidence.read_text())
+            manifest = json.loads((ROOT / "docs/evidence/capture_manifest.json").read_text())
+            for number, item in enumerate(manifest["screenshots"], 1):
+                path = ROOT / "docs/evidence" / item["file"]
+                if hashlib.sha256(path.read_bytes()).hexdigest() != item["sha256"]:
+                    raise ValueError(f"Screenshot differs from capture manifest: {path.name}")
+                figure = Image(str(path))
+                figure.drawHeight *= (A4[0] - 88) / figure.drawWidth
+                figure.drawWidth = A4[0] - 88
+                story += [PageBreak(), Paragraph(f"Interface evidence — Figure {number}", STYLES["Heading1"]),
+                          Paragraph(escape(item["caption"]), STYLES["BodyText"]),
+                          Paragraph("Actual app capture: " + manifest["captured_utc"] + ". No participant or hardware test.", STYLES["BodyText"]), figure]
         path = output / filename
         SimpleDocTemplate(str(path), pagesize=A4, rightMargin=44, leftMargin=44,
             topMargin=42, bottomMargin=42, title=filename.removesuffix(".pdf"),

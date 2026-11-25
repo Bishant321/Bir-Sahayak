@@ -1,0 +1,19 @@
+{
+  "review_date": "2026-11-25",
+  "downloaded_metrics_equal_released_metrics": true,
+  "released_run_id": "20261120T170006911961Z-seed42",
+  "changes_retrain_released_model": false,
+  "physical_gadget_test": false,
+  "participant_study": false,
+  "pytest": {
+    "passed": 47,
+    "duration_seconds": 70.52,
+    "environment": "/private/tmp/studentbank-assessment-clean-20261124",
+    "scope": "current workspace; 45 existing checks plus two Git timeout cases"
+  },
+  "exploration": {
+    "rows": 400,
+    "total_pence": 2208225,
+    "charts": 3
+  }
+}

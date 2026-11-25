@@ -114,7 +114,7 @@ Run `python src/run_seed_study.py` for training seeds 21, 42 and 84, with the da
 
 For a fresh setup, clone this repository, create/activate a venv as above, install with `python -m pip install -r requirements-lock.txt`, then run `python -m pip check`, `python -m pytest -q`, and `streamlit run app.py`. The pinned lock was verified on macOS ARM64/Python 3.14.3; it is not a universal platform lock.
 
-PDF export is optional and separate from running the app: create a documentation venv, install `requirements-docs.txt`, then run `python scripts/export_assessment.py`. It writes clearly labelled documentation, reflection-guide and checklist PDFs to `dist/assessment/`. It does not generate a personal reflection or an official AI declaration. Final filenames need the student's surname and ID. The portfolio export includes the measured verification appendix.
+PDF export is optional and separate from running the app: create a documentation venv, install `requirements-docs.txt`, then run `python scripts/export_assessment.py`. It writes clearly labelled documentation, reflection draft, Q&A notes, supporting AI statement, guide, checklist and coursework-review PDFs to `dist/assessment/`. The commentary needs personal review; the supporting statement is not the official declaration. The portfolio includes measured verification and four captioned real app screenshots. For local personalised copies, provide a JSON file with `name`, `student_id` and `surname`, then run `python scripts/export_assessment.py --identity dist/submission/identity.json`. These copies remain in ignored `dist/submission/`; do not force-add private submission files to Git.
 
 ## Implementation references
 
@@ -122,3 +122,13 @@ PDF export is optional and separate from running the app: create a documentation
 - [PyTorch model serialisation](https://docs.pytorch.org/docs/stable/notes/serialization) for state-dictionary checkpoints; prediction loads the local weights with `weights_only=True`.
 - [scikit-learn data leakage guidance](https://scikit-learn.org/stable/common_pitfalls.html) for fitting preprocessing only on training data.
 - [scikit-learn grouped cross-validation](https://scikit-learn.org/stable/modules/cross_validation) for the rationale behind keeping related groups apart. The project implements its own per-class group assignment.
+
+## Complete coursework review and exploration
+
+[Review of all supplied materials](docs/COURSEWORK_REVIEW.md) distinguishes the final brief from teaching exercises and the superseded CSV-assistant proposal. [Reflection draft](docs/REFLECTION_DRAFT.md) and [suggested Q&A](docs/REFLECTION_QA_DRAFT.md) use recorded facts; review them for your own understanding before submission.
+
+Run `python src/explore_data.py` to generate `dist/exploration/profile.json` and an offline `exploration.html` containing labelled amount-distribution, description-length/amount and daily-total charts. This whole-fixture analysis is descriptive and was added after model training.
+
+Optional screenshot reproduction: install `requirements-evidence.txt` in a separate environment, start Streamlit on port 8503, then run `python scripts/capture_evidence.py --url http://127.0.0.1:8503 --chrome /path/to/chrome`. It captures the actual interface and generates speech without playing it.
+
+Cloud-managed folders can delay file access or Git. Keep a downloaded local checkout for reliable runs. Training now bounds each Git metadata query to five seconds and records a collection error/unknown state rather than claiming a clean tree. Historical successful runs retain their original provenance.

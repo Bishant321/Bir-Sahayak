@@ -4,7 +4,9 @@ FGCT6020 — Artificial Intelligence and Creativity
 
 **ASSESSMENT WORKING DRAFT — NOT SUBMISSION-READY**
 
-Prepared 24 November 2026 from the implemented software and recorded experiments. Student name and ID must be supplied before final export. This is an AI-assisted evidence draft, not a statement that the student has independently performed or understood all work. Complete the personal reflection, official AI declaration and missing evaluation evidence before submission.
+Prepared from the implemented software and recorded experiments; revised 25 November 2026. Personalised local exports include the supplied student details. This is an AI-assisted evidence draft, not a statement that the student has independently performed or understood all work. Complete the personal reflection, official AI declaration and missing evaluation evidence before submission.
+
+{{STUDENT_DETAILS}}
 
 ## Abstract
 
@@ -20,15 +22,15 @@ The implementation extends isolated workshop training exercises through integrat
 
 ## Literature review and contextual research
 
-Mitchell et al. (2018/2019) propose model cards to communicate intended uses, evaluation procedures and limitations. For StudentBank, this supports placing the synthetic benchmark beside its known failure rather than presenting accuracy without context. A reporting document makes evidence inspectable, but does not make uncertain predictions correct [1].
+Mitchell et al. (2019) propose model cards to communicate intended uses, evaluation procedures and limitations. For StudentBank, this supports placing the synthetic benchmark beside its known failure rather than presenting accuracy without context. A reporting document makes evidence inspectable, but does not make uncertain predictions correct (Mitchell et al., 2019).
 
-Gebru et al. (2018, revised 2021) propose dataset documentation covering motivation, composition, creation and intended uses. This is relevant because StudentBank's apparent success depends on a highly constructed dataset. The data card identifies generator-assigned labels, artificial class balance and shared description templates, enabling readers to question what the test actually measures [2].
+Gebru et al. (2021) propose dataset documentation covering motivation, composition, creation and intended uses. This is relevant because StudentBank's apparent success depends on a highly constructed dataset. The data card identifies generator-assigned labels, artificial class balance and shared description templates, enabling readers to question what the test actually measures (Gebru et al., 2021).
 
-Crawford and Joler's *Anatomy of an AI System* examines Amazon Echo through human labour, data and material infrastructure. It broadens the proposed gadget evaluation beyond a convenient spoken response. StudentBank should account for development labour, hardware, energy and reuse, while acknowledging that its local prototype is much smaller and architecturally different from the cloud-connected Echo case. Local execution does not establish zero environmental impact [3].
+Crawford and Joler's *Anatomy of an AI System* examines Amazon Echo through human labour, data and material infrastructure. It broadens the proposed gadget evaluation beyond a convenient spoken response. StudentBank should account for development labour, hardware, energy and reuse, while acknowledging that its local prototype is much smaller and architecturally different from the cloud-connected Echo case. Local execution does not establish zero environmental impact (Crawford and Joler, 2018).
 
-Jansen et al. (2015) frame data physicalization as communicating and exploring data through physical representations. This supplies an adjacent creative precedent for questioning what a physical object contributes beyond a screen. StudentBank's speaker does not encode data through changing physical geometry, so it should not be described as an implemented data physicalization merely because it uses hardware. The relevant design question is whether the chosen medium contributes to understanding, which requires evaluation [4].
+Jansen et al. (2015) frame data physicalization as communicating and exploring data through physical representations. This supplies an adjacent creative precedent for questioning what a physical object contributes beyond a screen. StudentBank's speaker does not encode data through changing physical geometry, so it should not be described as an implemented data physicalization merely because it uses hardware. The relevant design question is whether the chosen medium contributes to understanding, which requires evaluation (Jansen et al., 2015).
 
-These sources were reviewed during the 24 November assessment revision, after the first implementation. They inform the current documentation, critique and proposed evaluation. The student should add sources actually used during earlier development, a concrete creative precedent they have examined, and their own account of how research changed decisions. Do not retrospectively invent research influence.
+These sources were reviewed during the 24 November assessment revision, after the first implementation. They inform the current documentation, critique and proposed evaluation. They are later critical framing, not evidence of research undertaken before the original build. The physicalization paper is an adjacent interaction precedent; the Echo study provides a concrete voice-device critique. Neither establishes that StudentBank improves comprehension.
 
 ## Methodology
 
@@ -38,9 +40,11 @@ The generator creates 400 fictional outgoing GBP transactions: 80 each for groce
 
 Descriptions alone enter the classifier. Category and merchant-group columns support evaluation but are excluded from prediction features. Input validation rejects malformed dates, non-GBP currency, duplicate identifiers and invalid amounts. Income, refunds and transfers are outside this positive-outgoing schema; treating them as spending would be misleading.
 
+Whole-fixture exploration is reproducible with `python src/explore_data.py`: it profiles missing/blank values, duplicates, types, class balance, amounts and dates, and exports labelled distribution, relationship and time-series charts. This analysis was added during the 25 November review; it was not used retrospectively to choose the released checkpoint. Its artificial patterns do not describe real student behaviour.
+
 ### Model and evaluation design
 
-The default split is 240 training, 80 validation and 80 test rows. Merchant groups remain in a single partition, and preprocessing is fitted only on training descriptions. Character TF-IDF features feed a 64-unit hidden layer with ReLU and dropout, followed by five output logits. Adam and cross-entropy train the network. Validation macro F1 selects the checkpoint; lower validation loss breaks ties. Test labels are evaluated after checkpoint selection.
+The default split is 240 training, 80 validation and 80 test rows. Merchant groups remain in a single partition, and preprocessing is fitted only on training descriptions. Training-only feature fitting follows the leakage guidance (Scikit-learn contributors, n.d.). Character TF-IDF features feed a 64-unit hidden layer with ReLU and dropout, followed by five output logits. Adam and cross-entropy train the network. Validation macro F1 selects the checkpoint; lower validation loss breaks ties. Test labels are evaluated after checkpoint selection.
 
 The majority classifier supplies a basic reference. Logistic regression is a stronger learned baseline using the same features and rows. A three-seed follow-up varies training seeds 21, 42 and 84 while preserving data/split seed 42. It records mean and sample standard deviation without choosing the highest-scoring test seed or replacing the dashboard model. This tests variation in training, not changes in the data distribution.
 
@@ -52,9 +56,9 @@ Scores below 0.60 or descriptions with no recognised features trigger review. Sc
 
 ### Reproducibility and development assistance
 
-The repository includes configuration, pinned dependencies, data generation, state-dictionary weights, reconstructed TF-IDF vocabulary, split manifests, per-epoch history, test predictions and checksums. New training records include system/hardware information and Git state captured before output generation. The documentation distinguishes operating-system capabilities: macOS speech is implemented and file generation tested, while Linux/Raspberry Pi speech and Windows support are limited.
+The recorded seeds, packaging and repeat-study follow the supplied reproducibility guidance (Gu, 2026/27) and PyTorch documentation (PyTorch contributors, n.d.). The repository includes configuration, pinned dependencies, data generation, state-dictionary weights, reconstructed TF-IDF vocabulary, split manifests, per-epoch history, test predictions and checksums. New training records include system/hardware information and Git state captured before output generation. The documentation distinguishes operating-system capabilities: macOS speech is implemented and file generation tested, while Linux/Raspberry Pi speech and Windows support are limited.
 
-An AI coding assistant generated substantial code, datasets, tests and documentation, executed training and supported debugging. Runtime classification uses the trained local model, not that coding assistant. The student supplied the concept and staged scope; the level of independent implementation and understanding must be documented in the reflection and declaration. Attribution is part of the method, not an optional appendix [5].
+OpenAI Codex (2026), an AI coding assistant, generated substantial code, datasets, tests and documentation, executed training and supported debugging. Runtime classification uses the trained local model, not that coding assistant. The student supplied the concept and staged scope; the level of independent implementation and understanding must be documented in the reflection and declaration. Attribution is part of the method, not an optional appendix (UCA, 2026/27).
 
 ## Results and analysis
 
@@ -88,7 +92,7 @@ The sample totals £22,082.25 across 400 outgoing transactions. Bills is the lar
 | 20 November | Complete pipeline rerun and GitHub save | Preserved run evidence and source version |
 | 24 November | Assessment/Week 9 review, seed study, fresh environment, cards and portfolio preparation | Stronger reproducibility and clearer separation of evidence from aspirations |
 
-The chronology is based on repository records and this development session. It is not a substitute for the student's explanation of why choices were made. Screenshots, sketches and genuine personal decision notes are still needed to strengthen the creative-process evidence.
+The chronology is based on repository records and this development session. It is not a substitute for the student's explanation of why choices were made. Four actual app screenshots captured on 24 November are included in the PDF appendix with captions and capture provenance. Personal decision notes and any sketches remain for the student to supply if available.
 
 ## Ethics, inclusion and professional implications
 
@@ -106,15 +110,23 @@ The next substantive improvements are independent descriptive data, direct liste
 
 ## References
 
-1. Mitchell, M. et al. (2018 preprint; 2019 conference publication). *Model Cards for Model Reporting*. https://arxiv.org/abs/1810.03993. Reviewed 24 November 2026.
-2. Gebru, T. et al. (2018, revised 2021). *Datasheets for Datasets*. https://arxiv.org/abs/1803.09010. Reviewed 24 November 2026.
-3. Crawford, K. and Joler, V. (2018). *Anatomy of an AI System: The Amazon Echo as an anatomical map of human labor, data and planetary resources*. SHARE Lab and AI Now Institute. Supplied map and publication, especially publication pp. 3 and 14. https://www.anatomyof.ai.
-4. Jansen, Y., Dragicevic, P., Isenberg, P., Alexander, J., Karnik, A., Kildal, J., Subramanian, S. and Hornbæk, K. (2015). *Opportunities and Challenges for Data Physicalization*. CHI '15, pp. 3227–3236. https://doi.org/10.1145/2702123.2702180. Author manuscript: https://petra.isenberg.cc/publications/papers/Jansen_2015_OAC.pdf.
-5. UCA (2026/27). *FGCT6020 Assessment Brief*, supplied PDF, pp. 1–5. Requirements and learning outcomes; not an external research finding.
-6. Gu, G. (2026/27). *Week 9: Deep learning frameworks and reproducibility*, supplied FGCT6020 slides, especially slides 43–46 and 54–64.
-7. PyTorch contributors. *Learn the Basics; Reproducibility; Serialization semantics*. Technical references used by the implementation: https://docs.pytorch.org/tutorials/beginner/basics/intro.html; https://docs.pytorch.org/docs/stable/notes/randomness.html; https://docs.pytorch.org/docs/stable/notes/serialization.html.
-8. Scikit-learn contributors. *Common pitfalls and recommended practices*. Preprocessing/data-leakage reference: https://scikit-learn.org/stable/common_pitfalls.html.
-9. OpenAI Codex coding assistant (2026). Development conversations and generated/revised implementation, tests and documentation for StudentBank. Scope is detailed in `docs/AI_USE_DISCLOSURE.md`; no model identifier is asserted where not recorded.
+Crawford, K. and Joler, V. (2018) *Anatomy of an AI System: The Amazon Echo as an anatomical map of human labor, data and planetary resources*. SHARE Lab and AI Now Institute. Supplied map and publication, especially pp. 3 and 14. Available at: https://www.anatomyof.ai (Supplied copies reviewed: 24–25 November 2026).
+
+Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J.W., Wallach, H., Daumé III, H. and Crawford, K. (2021) *Datasheets for Datasets*. Communications of the ACM. Available at: https://arxiv.org/abs/1803.09010 (Accessed: 25 November 2026).
+
+Gu, G. (2026/27) *Week 9: Deep learning frameworks and reproducibility*. Supplied FGCT6020 slides, especially 43–46 and 54–64.
+
+Jansen, Y., Dragicevic, P., Isenberg, P., Alexander, J., Karnik, A., Kildal, J., Subramanian, S. and Hornbæk, K. (2015) ‘Opportunities and Challenges for Data Physicalization’. In: *Proceedings of CHI 2015*, pp. 3227–3236. Available at: https://doi.org/10.1145/2702123.2702180 (Author manuscript reviewed: 24 November 2026, https://petra.isenberg.cc/publications/papers/Jansen_2015_OAC.pdf).
+
+Mitchell, M., Wu, S., Zaldivar, A., Barnes, P., Vasserman, L., Hutchinson, B., Spitzer, E., Raji, I.D. and Gebru, T. (2019) *Model Cards for Model Reporting*. FAT* 2019. Available at: https://arxiv.org/abs/1810.03993 (Accessed: 25 November 2026).
+
+OpenAI Codex coding assistant (2026) *StudentBank development conversations and generated/revised code, tests and documentation*. November. Private development record; assistance described in `docs/AI_USE_DISCLOSURE.md`.
+
+PyTorch contributors (n.d.) *Learn the Basics; Reproducibility; Serialization semantics*. Available at: https://docs.pytorch.org/tutorials/beginner/basics/intro.html; https://docs.pytorch.org/docs/stable/notes/randomness.html; https://docs.pytorch.org/docs/stable/notes/serialization.html (Accessed: 24 November 2026).
+
+Scikit-learn contributors (n.d.) *Common pitfalls and recommended practices*. Available at: https://scikit-learn.org/stable/common_pitfalls.html (Accessed: 24 November 2026).
+
+UCA (2026/27) *FGCT6020 Assessment Brief*. Supplied PDF, pp. 1–5.
 
 ## Appendices and evidence index
 
@@ -122,4 +134,25 @@ Implementation repository: https://github.com/Bishant321/Bir-Sahayak. Dependency
 
 Code: `app.py`, `src/train.py`, `src/predict.py`, `src/run_seed_study.py`, `src/studentbank/`. Data and model: `DATA_CARD.md`, `MODEL_CARD.md`, `data/sample_transactions.csv`, `models/`. Evidence: `experiment_log.csv`, `experiments/runs/`, `experiments/seed_studies/`, `experiments/exploratory_predictions.json`, `experiments/voice_verification.json`, `experiments/ASSESSMENT_VERIFICATION.md`. Outputs: classified CSV and summary WAV in `dist/`. The old CSV assistant is historical work in `archive/`, not the active implementation.
 
-Add genuine screenshots of the overview, an incorrect prediction, the evaluation screen and the voice controls. Caption each with date, dataset and what it demonstrates. Add student-selected conversation/prompt excerpts that show actual decisions; do not fabricate a prompt log. Attach the official AI declaration and final reflection separately. This draft does not include participant results, a filmed Pi demonstration, the official declaration or the student's identity details.
+The PDF appendix includes four real app screenshots from `docs/evidence/`, captured on 24 November 2026. The capture manifest records hashes and confirms no audio playback, participant study or hardware test. `docs/COURSEWORK_REVIEW.md` maps every supplied teaching document to the project. `docs/REFLECTION_DRAFT.md` provides a separate AI-assisted commentary for personal review. The official AI declaration must still be obtained and completed; this supporting pack does not include one. Personalised PDFs include the student details locally, while public drafts omit them.
+
+
+### Learning outcomes and recorded scope decisions
+
+| Learning outcome | Evidence in this portfolio | Limit |
+| --- | --- | --- |
+| LO1: AI context, concepts and processes | Background/literature, description features, model architecture, research questions and critique | The student must explain the concepts independently; generated prose is not proof of understanding. |
+| LO2: programming workflows and presentation | Modular Python, configuration, Git history, reproducible checks, charts and documented interface | A different-machine setup and final student review remain outstanding. |
+| LO3: refined and ethical programming/ML practice | Group-aware evaluation, baselines, exact calculations, explicit playback, failure analysis and attribution | No demonstrated participant benefit or real-bank generalisation. |
+
+These are evidence locations against the brief (UCA, 2026/27:4), not separately weighted marks or a grade prediction.
+
+The following excerpts are from the user's supplied development conversation, not a reconstructed experiment log. Their dates are not asserted where absent from the record.
+
+| Recorded user request | Observed development consequence |
+| --- | --- |
+| “My project takes simulated UK banking transaction data and uses AI to classify spending and generate financial insights” | Replaced the general CSV-cleaning focus with the separate StudentBank classification prototype. The remainder of the proposal identifies visual/spoken output and a planned gadget. |
+| “now run all” | Assistant-executed training and checks were recorded; this is not evidence that the student independently executed them. |
+| “check everything according to pdf i have provided all see and correct them” | The 25 November document map, reference corrections, exploratory evidence and updated PDF exports. |
+
+The full private conversation remains with the student. No personal reflection, participant feedback or development timestamp is inferred from these short excerpts.

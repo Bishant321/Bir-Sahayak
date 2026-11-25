@@ -1,0 +1,6 @@
+# Generated artefacts are binary, including ReportLab's ASCII-encoded PDFs.
+*.pdf binary
+*.png binary
+*.zip binary
+*.pt binary
+*.wav binary

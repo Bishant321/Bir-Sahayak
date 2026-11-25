@@ -1,4 +1,4 @@
-# FGCT6020 assessment readiness — 24 November 2026
+# FGCT6020 assessment readiness — 25 November 2026
 
 Source: supplied *FGCT6020 Assessment Brief*, 2026/27, pages 1–5. This document maps evidence; it does not certify a grade or replace the Module Assessment Rubric, which was not supplied.
 
@@ -17,10 +17,10 @@ Source: supplied *FGCT6020 Assessment Brief*, 2026/27, pages 1–5. This documen
 | --- | --- | --- |
 | Clear challenge, rationale and position (pp. 2–3) | Portfolio background and proposal | Student checks the position reflects their intentions |
 | Implement an AI system beyond workshop exercises (p. 2) | Trained classifier, baselines, strict CSV validation, exact totals, visual/voice interface, tests | Explain the integration and creative choices; complexity alone does not guarantee the standard |
-| Abstract, background, literature review, methodology, results and analysis, conclusion, references, appendices (p. 2) | `PORTFOLIO_DRAFT.md` and exported draft PDF | Verify claims, develop original critical discussion, add genuine screenshots and captions |
+| Abstract, background, literature review, methodology, results and analysis, conclusion, references, appendices (p. 2) | `PORTFOLIO_DRAFT.md` and exported draft PDF | Four genuine dated/captioned screenshots now included; student reviews claims and critical discussion |
 | Research linked to making and iteration (pp. 1–3) | Development chronology, sources, failure probes, seed study | Add personal decision evidence; distinguish later research from earlier design choices |
 | Critical evaluation and ethical/inclusive practice (pp. 2–3) | Model/data cards, known failure, ethical discussion, user-test protocol | Conduct and record real comprehension/listening tests if claiming benefit |
-| Reflection up to 1,200 words or 7–8 minute video (pp. 2, 4–5) | `REFLECTION_GUIDE.md` and guide PDF | Student writes/records authentic reflection; guide is not a completed reflection |
+| Reflection up to 1,200 words or 7–8 minute video (pp. 2, 4–5) | `REFLECTION_DRAFT.md`, Q&A notes and separate reflection PDF | AI-assisted commentary is within the word limit; student checks it against their own understanding and contribution |
 | AI declaration and attribution (pp. 1–3) | Detailed AI-use disclosure and declaration preparation notes | Complete official form, check all credits and institutional guidance |
 | Repository links and supporting artefacts (pp. 2–3) | GitHub URL, scripts, logs, models, audio and CSV | Ensure final links and final committed version match the submission |
 
@@ -40,4 +40,4 @@ Three training seeds, mean/sample standard deviation, a model card and clean-env
 
 ## Final human checks
 
-Supply the correct surname/student ID; replace draft filenames; remove all draft markers only after resolving the missing evidence. Check the actual exported PDFs, citations and word count. Include the official declaration. Do not present a proposed study as completed or report an unheard audio file as tested speaker delivery. If no physical gadget is completed, describe the submitted outcome as a computer prototype and justify the reduced scope honestly.
+Personalised local PDFs use the supplied name/ID and required filename pattern; remove all draft markers only after resolving the missing evidence. Check the actual exported PDFs, Harvard-style citations and word count. See `COURSEWORK_REVIEW.md` for the complete supplied-material map. Include the official declaration. Do not present a proposed study as completed or report an unheard audio file as tested speaker delivery. If no physical gadget is completed, describe the submitted outcome as a computer prototype and justify the reduced scope honestly.

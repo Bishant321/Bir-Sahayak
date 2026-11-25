@@ -69,3 +69,14 @@ Offline speech generation also completed: the updated `dist/studentbank_summary.
 The supplied final assessment brief requires structured portfolio documentation, a reflection or video, an AI declaration and supporting evidence. Added a traceable portfolio draft, reflection guide, model/data cards, an evaluation protocol and an evidence checklist. Research reviewed at this point is explicitly identified as later contextual work rather than retroactively attributed to the original design.
 
 Committed experiment code as `b1a55e3`, then verified a fresh local clone in a new venv installed from the pinned lock. All 45 tests passed in 7.59 seconds; dependency checks and CLI prediction passed. Three training seeds (21/42/84) on a fixed split produced 1.000 ± 0.000 sample SD accuracy/macro F1 for both learned models. This supports repeatability on the artificial fixture, not real-world effectiveness. The selected dashboard model was preserved. See `ASSESSMENT_VERIFICATION.md` for actual run IDs, provenance and unresolved human/hardware checks.
+
+
+## 25 November 2026 — full supplied-material review
+
+Reviewed all 26 named course resources and distinguished the final brief from separate workshop tasks and the superseded CSV-assistant scope. Added `docs/COURSEWORK_REVIEW.md`, Harvard-style portfolio/commentary references, evidence-based Q&A notes and personalised local draft exports. Four app captures from 24 November now appear in the documentation appendix; no hardware or participant claims were added.
+
+Ran `src/explore_data.py` after model development: 400 synthetic rows, no missing/blank values or repeated IDs/descriptions, 80 rows per category, total 2,208,225 pence. This is whole-fixture exploration, not a new classification benchmark or evidence that these charts informed earlier training. Profile: `assessment_20261125/data_profile.json`; offline charts: `dist/exploration/exploration.html`.
+
+Some cloud-backed file reads and Git status calls stalled in the workspace. The initial existing test suite eventually passed 45 tests in 49.32 seconds. Git provenance collection now has a five-second timeout per command and records unknown state plus an error class on failure, retaining a known revision if available. Historical measurements and the released model remain unchanged. The new regression checks exercise both revision/status timeout paths.
+
+Post-change verification: **47 tests passed in 70.52 seconds** in the existing clean environment against the current workspace. This is a regression run, not a newly cloned or different-machine test.
