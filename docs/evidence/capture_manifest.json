@@ -1,0 +1,33 @@
+{
+  "captured_utc": "2026-11-24T14:58:52.027745+00:00",
+  "source": "Actual local Streamlit app, automated Chrome session",
+  "viewport": {
+    "width": 1440,
+    "height": 1050
+  },
+  "screenshots": [
+    {
+      "file": "01_overview.png",
+      "caption": "The running overview with 400 fictional transactions and exact total \u00a322,082.25. This is interface evidence, not participant evaluation.",
+      "sha256": "9cac9822ac475ba903f8b5edde26680dec571ce6f1fcc0a01f76032b577a5c8b"
+    },
+    {
+      "file": "02_known_failure.png",
+      "caption": "The previously documented TESCO EXPRESS 0831 probe is again suggested as transport, although its intended reference category is groceries. The high score does not guarantee correctness.",
+      "sha256": "c3f04cb7d94cc845fa197a41475cf9f897815656f27478b45bea3cd7670c88e7"
+    },
+    {
+      "file": "03_evaluation.png",
+      "caption": "The model evaluation screen shows baseline comparisons, a confusion matrix and learning curves. Results concern the synthetic fixture and do not establish real-bank accuracy.",
+      "sha256": "0b530da0d931a158d43079288d4146cee653012e3cdc7e1e1444ac7fec3fa2cb"
+    },
+    {
+      "file": "04_voice_controls.png",
+      "caption": "Offline speech was generated and the audio player is paused. This demonstrates controls and audio availability, not pronunciation, audible delivery or a physical speaker test.",
+      "sha256": "e5a970e2fa29ddc5c3cf276be3745853131aefee0874463d912159546333a3ec"
+    }
+  ],
+  "participant_study": false,
+  "hardware_test": false,
+  "audio_played": false
+}

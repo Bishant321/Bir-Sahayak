@@ -1,0 +1,2 @@
+# Optional screenshot automation; also requires an installed Chrome browser.
+playwright==1.65.2
