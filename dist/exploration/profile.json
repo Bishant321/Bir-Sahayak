@@ -1,0 +1,72 @@
+{
+  "created_utc": "2026-11-25T09:41:25.556876+00:00",
+  "dataset_sha256": "8e15a7eea113d27d086406cb03ce2267049b9c06a99dc08474f4b37d7a4bef78",
+  "rows": 400,
+  "source_columns": [
+    "transaction_id",
+    "date",
+    "description",
+    "amount_gbp",
+    "currency",
+    "category",
+    "merchant_group"
+  ],
+  "validated_types": {
+    "transaction_id": "str",
+    "date": "str",
+    "description": "str",
+    "amount_gbp": "str",
+    "currency": "str",
+    "category": "str",
+    "merchant_group": "str",
+    "amount_pence": "int64",
+    "GBP": "float64"
+  },
+  "blank_counts": {
+    "transaction_id": 0,
+    "date": 0,
+    "description": 0,
+    "amount_gbp": 0,
+    "currency": 0,
+    "category": 0,
+    "merchant_group": 0,
+    "amount_pence": 0,
+    "GBP": 0
+  },
+  "null_counts": {
+    "transaction_id": 0,
+    "date": 0,
+    "description": 0,
+    "amount_gbp": 0,
+    "currency": 0,
+    "category": 0,
+    "merchant_group": 0,
+    "amount_pence": 0,
+    "GBP": 0
+  },
+  "duplicate_ids": 0,
+  "duplicate_descriptions": 0,
+  "date_range": [
+    "2026-09-01",
+    "2026-10-31"
+  ],
+  "total_pence": 2208225,
+  "amount_pence_statistics": {
+    "count": 400.0,
+    "mean": 5520.5625,
+    "std": 3959.5613204900046,
+    "min": 184.0,
+    "25%": 2421.5,
+    "50%": 4736.5,
+    "75%": 7110.0,
+    "max": 17836.0
+  },
+  "reference_class_counts": {
+    "shopping": 80,
+    "bills": 80,
+    "transport": 80,
+    "groceries": 80,
+    "entertainment": 80
+  },
+  "interpretation": "Whole-fixture exploration of fictional spending; not representative student behaviour or model evaluation. Amounts are not classifier inputs."
+}
