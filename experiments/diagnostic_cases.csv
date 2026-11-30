@@ -1,0 +1,41 @@
+case_id,kind,description,expected_category,rationale
+G01,supported,ALDI STORES 0927,groceries,Illustrative supermarket merchant
+G02,supported,SAINSBURYS S/MKT 2184,groceries,Illustrative supermarket abbreviation
+G03,supported,LIDL GB TILL 03,groceries,Illustrative supermarket merchant
+G04,supported,WAITROSE CARD PURCHASE,groceries,Illustrative supermarket merchant
+G05,supported,Vegetables from the market stall,groceries,Explicit food purchase context
+G06,supported,Milk and cereal at the corner shop,groceries,Explicit food purchase context
+T01,supported,TFL OYSTER TOPUP,transport,Transit payment context
+T02,supported,NATIONAL EXPRESS COACH,transport,Coach operator context
+T03,supported,NORTHERN RAIL WEB,transport,Rail operator context
+T04,supported,STAGECOACH SMART CARD,transport,Bus operator context
+T05,supported,Taxi ride back to campus,transport,Explicit journey context
+T06,supported,Single journey on the underground,transport,Explicit journey context
+S01,supported,PRIMARK 0063,shopping,Illustrative clothing retailer
+S02,supported,UNIQLO UK CARD,shopping,Illustrative clothing retailer
+S03,supported,WATERSTONES 124,shopping,Illustrative book retailer
+S04,supported,SPORTS DIRECT POS,shopping,Illustrative sports retailer
+S05,supported,Replacement backpack for university,shopping,Explicit goods purchase
+S06,supported,Notebook and pens from campus store,shopping,Explicit stationery purchase
+B01,supported,OCTOPUS ENERGY DD,bills,Energy provider and direct debit context
+B02,supported,THAMES WATER SERVICES,bills,Water service context
+B03,supported,VODAFONE LTD DD,bills,Telecommunications direct debit context
+B04,supported,VIRGIN MEDIA PAYMENTS,bills,Telecommunications provider context
+B05,supported,Electricity standing charge,bills,Explicit utility charge
+B06,supported,Home internet monthly charge,bills,Explicit household service charge
+E01,supported,NETFLIX.COM,entertainment,Illustrative streaming service
+E02,supported,SPOTIFY PREMIUM,entertainment,Illustrative music service
+E03,supported,ODEON 0192,entertainment,Illustrative cinema merchant
+E04,supported,STEAMGAMES.COM,entertainment,Illustrative game platform
+E05,supported,Two seats at the theatre,entertainment,Explicit leisure purchase
+E06,supported,Admission to a comedy show,entertainment,Explicit leisure purchase
+A01,ambiguous,AMZN Mktp UK 8Q2,,Merchant alone does not identify goods or service
+A02,ambiguous,PAYPAL PAYMENT 4928,,Payment intermediary does not establish category
+A03,ambiguous,SUMUP CARD 1209,,Payment processor does not establish category
+A04,ambiguous,APPLE.COM/BILL,,Could refer to several kinds of goods or services
+A05,ambiguous,CARD PAYMENT 00017,,No spending-purpose information
+U01,unsupported,SALARY CREDIT ACME LTD,,Income outside outgoing-spending scope
+U02,unsupported,REFUND ORIGINAL CARD PURCHASE,,Refund outside positive-outgoing scope
+U03,unsupported,TRANSFER TO SAVINGS,,Transfer is not a purchase in the five-class scheme
+U04,unsupported,ATM CASH DISPENSE,,Cash withdrawal does not establish spending purpose
+U05,unsupported,INTERNATIONAL EUR PURCHASE,,Foreign-currency transaction outside GBP contract

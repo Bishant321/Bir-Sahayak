@@ -1,0 +1,9 @@
+{
+  "python_executable": "/private/tmp/studentbank-final-20261130/bin/python",
+  "platform": "macOS-26.3.1-arm64-arm-64bit-Mach-O",
+  "scope": "Fresh environment installed from requirements-lock.txt and requirements-docs.txt on the development Mac; not another-machine verification.",
+  "source_revision_before_finalisation": "a8cdb3b961a4b1b8f9631a745bdf5db7875c005b",
+  "source_state": "Uncommitted finalisation changes are being tested. Final source is saved in the subsequent commit.",
+  "released_model_sha256": "8b027c4488374a4261aff96b177e5dfd883ae03b7934a21c31cf3776c767204c",
+  "dataset_sha256": "8e15a7eea113d27d086406cb03ce2267049b9c06a99dc08474f4b37d7a4bef78"
+}

@@ -1,5 +1,7 @@
 # StudentBank AI Smart Financial Assistant
 
+Final scope decision, 30 November 2026: this document records the original staged proposal. The assessment submits the completed computer prototype; the Raspberry Pi extension and participant/listening studies remain future work. See `PORTFOLIO.md` for the delivered outcome and evaluation.
+
 Module: FGCT6020 — Artificial Intelligence and Creativity
 
 ## One-sentence definition

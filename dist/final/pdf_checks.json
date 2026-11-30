@@ -1,0 +1,24 @@
+[
+  {
+    "file": "studentbank_documentation.pdf",
+    "pages": 15,
+    "sha256": "2a14cdbd5eb639885cb4f58187ddd10f1ab70792a33fd95f85581c952a135b8c",
+    "embedded_images": 4
+  },
+  {
+    "file": "studentbank_reflection.pdf",
+    "pages": 2,
+    "sha256": "5fb53eab6404ff1c3f4a29bce36aa790a7600c16f6b7980c5379875f9fa80679",
+    "extracted_words_including_footers": 1023
+  },
+  {
+    "file": "studentbank_AI_supporting_statement.pdf",
+    "pages": 1,
+    "sha256": "9f25e908686408345d519451e0a157be66e90b8bafd5df924e853fd1a98a618d"
+  },
+  {
+    "file": "studentbank_submission_checklist.pdf",
+    "pages": 2,
+    "sha256": "22118048e1f6c1a69c621d83d1b17b7f00938f6c840647517a87adb0595e17df"
+  }
+]

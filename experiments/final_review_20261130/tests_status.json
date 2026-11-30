@@ -1,0 +1,6 @@
+{
+  "command": "python -m pytest -q -p no:cacheprovider",
+  "returncode": 0,
+  "elapsed_seconds": 92.95,
+  "environment": "fresh venv /private/tmp/studentbank-final-20261130; current workspace; same development Mac"
+}

@@ -80,3 +80,8 @@ Ran `src/explore_data.py` after model development: 400 synthetic rows, no missin
 Some cloud-backed file reads and Git status calls stalled in the workspace. The initial existing test suite eventually passed 45 tests in 49.32 seconds. Git provenance collection now has a five-second timeout per command and records unknown state plus an error class on failure, retaining a known revision if available. Historical measurements and the released model remain unchanged. The new regression checks exercise both revision/status timeout paths.
 
 Post-change verification: **47 tests passed in 70.52 seconds** in the existing clean environment against the current workspace. This is a regression run, not a newly cloned or different-machine test.
+
+
+## 30 November 2026 — assessment finalisation
+
+Prepared canonical portfolio, reflection, unsigned AI-use statement and submission checklist for the completed computer prototype. A fresh environment installed the pinned runtime/documentation dependencies and passed 50 tests in 91.01 seconds. The frozen assistant-authored diagnostic set contains 30 supported cases plus ten ambiguous/unsupported cases. Both learned models scored 19/30 supported cases (63.3%); neural macro F1 was 0.6254 versus logistic 0.6377. Three supported errors were unflagged; five of ten ambiguous/unsupported descriptions were flagged. The released model and threshold were preserved. No participant, listening or hardware result was invented. Protocol, full outputs and environment records: `experiments/final_review_20261130/`. New diagnostics are not training runs and do not add rows to `experiment_log.csv`.

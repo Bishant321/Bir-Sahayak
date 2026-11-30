@@ -1,0 +1,10 @@
+{
+  "case_count": 40,
+  "cases_sha256": "e1c4af714c0e687ff4d7ad281bcbb2d9be01c521f4caf23eabd6d274b3fd7052",
+  "authorship": "AI coding assistant; descriptions written before running this diagnostic evaluation, after reviewing earlier model failures.",
+  "purpose": "Exploratory fictional stress test. Not an independent real-bank benchmark.",
+  "model_policy": "Evaluate the released checkpoint without tuning or replacing it. Fit comparator only on the original training partition.",
+  "metrics": "Accuracy, macro F1 and per-class results on all supported cases, including flagged errors. Review counts for ambiguous/unsupported cases reported separately.",
+  "human_testing": "No participants or listening test.",
+  "interpretation": "Description-only probes test category suggestions and review flags; they do not exercise CSV currency/type validation. Merchant-only reference labels are illustrative assumptions, not customer-validated ground truth."
+}

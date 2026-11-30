@@ -1,0 +1,13 @@
+{
+  "automated_tests": "50 passed in 91.01 seconds",
+  "dependency_check": "No broken requirements found",
+  "public_documentation_pages": 15,
+  "public_reflection_words_including_footers": 1023,
+  "personalised_reflection_words_including_footers": 1019,
+  "public_exports_exclude_local_name_and_student_id": true,
+  "pdf_checks": "Checksums, required sections, four embedded screenshots, no unresolved placeholders or draft footers; both public and personalised exports verified.",
+  "visual_review": "Rendered documentation pages 1 and 4 and reflection page 2 inspected; layout and results table legible.",
+  "export_correction": "Initial export exposed a variable-name collision between screenshot and output manifests. Renamed the screenshot variable; both export modes and verification then succeeded.",
+  "official_ai_declaration": "Not supplied; student must complete and sign official myUCA form.",
+  "participant_listening_hardware_testing": "Not performed or claimed."
+}

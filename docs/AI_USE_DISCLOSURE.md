@@ -1,5 +1,7 @@
 # Development assistance disclosure — factual starting point
 
+On 30 November, at the user's request, the assistant prepared canonical portfolio and reflection text from recorded project facts, an unsigned AI-use statement, submission checklist and final PDF export mode. It authored 40 fictional diagnostic cases and an evaluator, explicitly informed by earlier failures. The finalisation request included saving the project locally and to the existing GitHub repository. Actual execution results are recorded under `experiments/final_review_20261130/`. No participant feedback, audible listening observation, independent student coding claim or signature was invented. The current disclosure is `docs/AI_USE_STATEMENT.md`; the official university form remains separate.
+
 An AI coding assistant generated the initial StudentBank Stage 1 implementation in this repository, including the synthetic data generator, PyTorch training and prediction pipeline, baseline comparison, Streamlit interface, automated tests and draft documentation. The assistant also ran training and local verification tools and recorded their actual results. This work replaced an earlier AI-assisted CSV data assistant, preserved under `archive/`.
 
 The user supplied the StudentBank concept, intended audience, hardware proposal, spending categories and staged scope. This file does not establish that the student has independently reviewed, understood or modified every generated component.

@@ -1,5 +1,7 @@
 # FGCT6020 assessment readiness — 25 November 2026
 
+Historical checklist. The current 30 November submission checklist is [SUBMISSION_CHECKLIST.md](SUBMISSION_CHECKLIST.md); canonical portfolio and reflection sources no longer use the `DRAFT` filenames.
+
 Source: supplied *FGCT6020 Assessment Brief*, 2026/27, pages 1–5. This document maps evidence; it does not certify a grade or replace the Module Assessment Rubric, which was not supplied.
 
 ## Submission requirements

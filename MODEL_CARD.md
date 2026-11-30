@@ -26,6 +26,12 @@ Shared category-specific phrases make the benchmark easy. The post-training prob
 
 No demographic attributes were collected; demographic fairness was not evaluated. No participant comprehension or accessibility improvement has been measured. No real-bank performance is claimed. New independent, ambiguous and abbreviated descriptions are needed before stronger conclusions.
 
+## Final diagnostic evaluation — 30 November 2026
+
+The additional assistant-authored fixture contains 30 supported descriptions and ten ambiguous/unsupported descriptions. Both learned models classified 19/30 supported cases correctly (63.33%); neural macro F1 was 0.6254 and logistic macro F1 0.6377. The neural review policy flagged nine supported cases but left three errors among 21 unflagged predictions. It flagged five of ten ambiguous/unsupported cases. Unsupported cases do not enter five-class accuracy.
+
+This fixture was frozen before evaluation, with prior failures known to its author. It is fictional exploratory evidence, not independent real-bank validation. Some supported merchant-only labels are simplified assumptions. Description-only probes do not test CSV currency rejection. The released checkpoint and threshold were preserved; logistic regression used only the original training partition and saved features. Protocol, checksums, full predictions and category metrics: `experiments/final_review_20261130/`.
+
 ## Interaction, speech and controls
 
 Python calculates totals with integer pence. Category totals inherit classification errors even when the overall sum is exact. Voice output uses deterministic text, includes the uncertainty distinction and requires explicit generation/playback. It does not take microphone input. A valid WAV has been generated on macOS; pronunciation and audible speaker delivery have not been evaluated. Windows lacks a speech adapter; the Linux adapter and Raspberry Pi need testing.

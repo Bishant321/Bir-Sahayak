@@ -2,6 +2,25 @@
 
 FGCT6020 — Artificial Intelligence and Creativity
 
+## Final assessment pack — 30 November 2026
+
+The assessed outcome is the **computer prototype**, with the physical Raspberry Pi gadget documented as future work. Current submission sources are [the portfolio](docs/PORTFOLIO.md), [reflection](docs/REFLECTION.md), [AI-use statement](docs/AI_USE_STATEMENT.md) and [submission checklist](docs/SUBMISSION_CHECKLIST.md). Earlier `DRAFT` files remain development history.
+
+Public PDFs are in [dist/final](dist/final). Personalised copies and a local backup pack are in `dist/final-submission/` on the development computer; student identity details are excluded from public exports. The official university AI declaration must still be obtained, completed and signed. Upload through myUCA/Turnitin by **18 December 2026, 15:00 GMT**; a GitHub push does not submit the assessment.
+
+The final fictional diagnostic evaluation is separate from the original synthetic benchmark. Its cases were written by the coding assistant after earlier failures were known, so it is exploratory evidence rather than independent real-bank validation. The released checkpoint is preserved.
+
+```bash
+python src/evaluate_diagnostics.py --output /tmp/studentbank_diagnostics.json
+python -m pytest -q
+python -m pip install -r requirements-docs.txt
+python scripts/export_assessment.py --release
+# Personalised local export, using your local identity JSON:
+python scripts/export_assessment.py --release --identity dist/submission/identity.json
+```
+
+Recorded final checks and limitations: [experiments/final_review_20261130](experiments/final_review_20261130).
+
 **Stage 1: a trained spending classifier and local visual dashboard.** This separate coursework project takes fictional UK banking transactions in GBP, predicts spending categories with PyTorch, and calculates exact spending summaries with Python. It does not connect to or modify the StudentBank mobile application.
 
 **Stage 2 now has a computer voice prototype.** The dashboard generates offline WAV speech and provides a player and download. Raspberry Pi integration, incoming payment alerts, OLED display and conversational assistance remain future work.

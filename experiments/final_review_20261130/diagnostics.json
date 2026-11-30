@@ -1,0 +1,1012 @@
+{
+  "evaluated_utc": "2026-11-30T19:58:14.656785+00:00",
+  "provenance": "Assistant-authored fictional diagnostic descriptions; frozen before this evaluation. Earlier model failures were known during authorship. No real-bank data, participant evidence or model tuning.",
+  "cases_sha256": "e1c4af714c0e687ff4d7ad281bcbb2d9be01c521f4caf23eabd6d274b3fd7052",
+  "evaluator_sha256": "c4cbe4ea38c5bfb17517aa3db33240729c25d62d1aa46186ec3b4c73c7b63787",
+  "model_sha256": "8b027c4488374a4261aff96b177e5dfd883ae03b7934a21c31cf3776c767204c",
+  "run_id": "20261120T170006911961Z-seed42",
+  "case_count": 40,
+  "pytorch_mlp": {
+    "supported": {
+      "accuracy": 0.6333333333333333,
+      "precision_macro": 0.6238095238095238,
+      "recall_macro": 0.6333333333333333,
+      "f1_macro": 0.6254079254079254,
+      "classification_report": {
+        "groceries": {
+          "precision": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8333333333333334,
+          "support": 6.0
+        },
+        "transport": {
+          "precision": 0.7142857142857143,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.7692307692307693,
+          "support": 6.0
+        },
+        "shopping": {
+          "precision": 0.4,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.36363636363636365,
+          "support": 6.0
+        },
+        "bills": {
+          "precision": 0.5714285714285714,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6153846153846154,
+          "support": 6.0
+        },
+        "entertainment": {
+          "precision": 0.6,
+          "recall": 0.5,
+          "f1-score": 0.5454545454545454,
+          "support": 6.0
+        },
+        "accuracy": 0.6333333333333333,
+        "macro avg": {
+          "precision": 0.6238095238095238,
+          "recall": 0.6333333333333333,
+          "f1-score": 0.6254079254079254,
+          "support": 30.0
+        },
+        "weighted avg": {
+          "precision": 0.6238095238095238,
+          "recall": 0.6333333333333333,
+          "f1-score": 0.6254079254079254,
+          "support": 30.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          5,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          5,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          4,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          1,
+          3
+        ]
+      ],
+      "category_order": [
+        "groceries",
+        "transport",
+        "shopping",
+        "bills",
+        "entertainment"
+      ],
+      "support": 30
+    },
+    "supported_review_count": 9,
+    "supported_unflagged_errors": 3,
+    "supported_unflagged_count": 21,
+    "ambiguous_or_unsupported_count": 10,
+    "ambiguous_or_unsupported_review_count": 5,
+    "note": "All supported cases enter accuracy, including flagged predictions. Ambiguous/unsupported cases have no five-class ground truth; report review behaviour separately."
+  },
+  "logistic_regression_supported": {
+    "accuracy": 0.6333333333333333,
+    "precision_macro": 0.6821428571428572,
+    "recall_macro": 0.6333333333333333,
+    "f1_macro": 0.6377289377289377,
+    "classification_report": {
+      "groceries": {
+        "precision": 0.8333333333333334,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.8333333333333334,
+        "support": 6.0
+      },
+      "transport": {
+        "precision": 0.625,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.7142857142857143,
+        "support": 6.0
+      },
+      "shopping": {
+        "precision": 0.2857142857142857,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3076923076923077,
+        "support": 6.0
+      },
+      "bills": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6666666666666666,
+        "support": 6.0
+      },
+      "entertainment": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 6.0
+      },
+      "accuracy": 0.6333333333333333,
+      "macro avg": {
+        "precision": 0.6821428571428572,
+        "recall": 0.6333333333333333,
+        "f1-score": 0.6377289377289377,
+        "support": 30.0
+      },
+      "weighted avg": {
+        "precision": 0.6821428571428572,
+        "recall": 0.6333333333333333,
+        "f1-score": 0.6377289377289377,
+        "support": 30.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        5,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        4,
+        0
+      ],
+      [
+        0,
+        2,
+        1,
+        0,
+        3
+      ]
+    ],
+    "category_order": [
+      "groceries",
+      "transport",
+      "shopping",
+      "bills",
+      "entertainment"
+    ],
+    "support": 30
+  },
+  "baseline_note": "Logistic regression refitted using released training partitions and saved training-only vocabulary; no diagnostic cases used for fitting or selection.",
+  "cases": [
+    {
+      "case_id": "G01",
+      "kind": "supported",
+      "description": "ALDI STORES 0927",
+      "expected_category": "groceries",
+      "rationale": "Illustrative supermarket merchant",
+      "predicted_category": "groceries",
+      "model_score": 0.9137725234031677,
+      "needs_review": false,
+      "display_category": "groceries",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.9137725234031677,
+        "transport": 0.020242370665073395,
+        "shopping": 0.02678949013352394,
+        "bills": 0.016504116356372833,
+        "entertainment": 0.022691473364830017
+      },
+      "logistic_prediction": "groceries"
+    },
+    {
+      "case_id": "G02",
+      "kind": "supported",
+      "description": "SAINSBURYS S/MKT 2184",
+      "expected_category": "groceries",
+      "rationale": "Illustrative supermarket abbreviation",
+      "predicted_category": "groceries",
+      "model_score": 0.993023157119751,
+      "needs_review": false,
+      "display_category": "groceries",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.993023157119751,
+        "transport": 0.0016230038600042462,
+        "shopping": 0.001620772760361433,
+        "bills": 0.001992307137697935,
+        "entertainment": 0.0017405683174729347
+      },
+      "logistic_prediction": "groceries"
+    },
+    {
+      "case_id": "G03",
+      "kind": "supported",
+      "description": "LIDL GB TILL 03",
+      "expected_category": "groceries",
+      "rationale": "Illustrative supermarket merchant",
+      "predicted_category": "groceries",
+      "model_score": 0.8891493082046509,
+      "needs_review": false,
+      "display_category": "groceries",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.8891493082046509,
+        "transport": 0.01487816870212555,
+        "shopping": 0.011206965893507004,
+        "bills": 0.06627575308084488,
+        "entertainment": 0.018489819020032883
+      },
+      "logistic_prediction": "groceries"
+    },
+    {
+      "case_id": "G04",
+      "kind": "supported",
+      "description": "WAITROSE CARD PURCHASE",
+      "expected_category": "groceries",
+      "rationale": "Illustrative supermarket merchant",
+      "predicted_category": "entertainment",
+      "model_score": 0.49585434794425964,
+      "needs_review": true,
+      "display_category": "needs review",
+      "review_reason": "Low model score",
+      "scores": {
+        "groceries": 0.010906835086643696,
+        "transport": 0.00662032188847661,
+        "shopping": 0.47825756669044495,
+        "bills": 0.008360977284610271,
+        "entertainment": 0.49585434794425964
+      },
+      "logistic_prediction": "shopping"
+    },
+    {
+      "case_id": "G05",
+      "kind": "supported",
+      "description": "Vegetables from the market stall",
+      "expected_category": "groceries",
+      "rationale": "Explicit food purchase context",
+      "predicted_category": "groceries",
+      "model_score": 0.7981740236282349,
+      "needs_review": false,
+      "display_category": "groceries",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.7981740236282349,
+        "transport": 0.03135809674859047,
+        "shopping": 0.11712907999753952,
+        "bills": 0.036335136741399765,
+        "entertainment": 0.0170036219060421
+      },
+      "logistic_prediction": "groceries"
+    },
+    {
+      "case_id": "G06",
+      "kind": "supported",
+      "description": "Milk and cereal at the corner shop",
+      "expected_category": "groceries",
+      "rationale": "Explicit food purchase context",
+      "predicted_category": "groceries",
+      "model_score": 0.9285404682159424,
+      "needs_review": false,
+      "display_category": "groceries",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.9285404682159424,
+        "transport": 0.01349826343357563,
+        "shopping": 0.0452437587082386,
+        "bills": 0.00865446962416172,
+        "entertainment": 0.004063043277710676
+      },
+      "logistic_prediction": "groceries"
+    },
+    {
+      "case_id": "T01",
+      "kind": "supported",
+      "description": "TFL OYSTER TOPUP",
+      "expected_category": "transport",
+      "rationale": "Transit payment context",
+      "predicted_category": "transport",
+      "model_score": 0.6190299391746521,
+      "needs_review": false,
+      "display_category": "transport",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.13216611742973328,
+        "transport": 0.6190299391746521,
+        "shopping": 0.035002633929252625,
+        "bills": 0.13018597662448883,
+        "entertainment": 0.08361534029245377
+      },
+      "logistic_prediction": "transport"
+    },
+    {
+      "case_id": "T02",
+      "kind": "supported",
+      "description": "NATIONAL EXPRESS COACH",
+      "expected_category": "transport",
+      "rationale": "Coach operator context",
+      "predicted_category": "transport",
+      "model_score": 0.996935248374939,
+      "needs_review": false,
+      "display_category": "transport",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.0008629396324977279,
+        "transport": 0.996935248374939,
+        "shopping": 0.0008434815681539476,
+        "bills": 0.0010963401291519403,
+        "entertainment": 0.0002619377337396145
+      },
+      "logistic_prediction": "transport"
+    },
+    {
+      "case_id": "T03",
+      "kind": "supported",
+      "description": "NORTHERN RAIL WEB",
+      "expected_category": "transport",
+      "rationale": "Rail operator context",
+      "predicted_category": "transport",
+      "model_score": 0.8695217967033386,
+      "needs_review": false,
+      "display_category": "transport",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.02991117164492607,
+        "transport": 0.8695217967033386,
+        "shopping": 0.0631052777171135,
+        "bills": 0.03011501207947731,
+        "entertainment": 0.007346718106418848
+      },
+      "logistic_prediction": "transport"
+    },
+    {
+      "case_id": "T04",
+      "kind": "supported",
+      "description": "STAGECOACH SMART CARD",
+      "expected_category": "transport",
+      "rationale": "Bus operator context",
+      "predicted_category": "shopping",
+      "model_score": 0.38723769783973694,
+      "needs_review": true,
+      "display_category": "needs review",
+      "review_reason": "Low model score",
+      "scores": {
+        "groceries": 0.1544398069381714,
+        "transport": 0.2541061341762543,
+        "shopping": 0.38723769783973694,
+        "bills": 0.08710409700870514,
+        "entertainment": 0.11711224168539047
+      },
+      "logistic_prediction": "shopping"
+    },
+    {
+      "case_id": "T05",
+      "kind": "supported",
+      "description": "Taxi ride back to campus",
+      "expected_category": "transport",
+      "rationale": "Explicit journey context",
+      "predicted_category": "transport",
+      "model_score": 0.4808160960674286,
+      "needs_review": true,
+      "display_category": "needs review",
+      "review_reason": "Low model score",
+      "scores": {
+        "groceries": 0.08367229998111725,
+        "transport": 0.4808160960674286,
+        "shopping": 0.0267220176756382,
+        "bills": 0.047971274703741074,
+        "entertainment": 0.3608182966709137
+      },
+      "logistic_prediction": "transport"
+    },
+    {
+      "case_id": "T06",
+      "kind": "supported",
+      "description": "Single journey on the underground",
+      "expected_category": "transport",
+      "rationale": "Explicit journey context",
+      "predicted_category": "transport",
+      "model_score": 0.8861168026924133,
+      "needs_review": false,
+      "display_category": "transport",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.022572563961148262,
+        "transport": 0.8861168026924133,
+        "shopping": 0.052730221301317215,
+        "bills": 0.029147140681743622,
+        "entertainment": 0.009433365426957607
+      },
+      "logistic_prediction": "transport"
+    },
+    {
+      "case_id": "S01",
+      "kind": "supported",
+      "description": "PRIMARK 0063",
+      "expected_category": "shopping",
+      "rationale": "Illustrative clothing retailer",
+      "predicted_category": "groceries",
+      "model_score": 0.6493057608604431,
+      "needs_review": false,
+      "display_category": "groceries",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.6493057608604431,
+        "transport": 0.08299344778060913,
+        "shopping": 0.08084864169359207,
+        "bills": 0.09539828449487686,
+        "entertainment": 0.09145381301641464
+      },
+      "logistic_prediction": "groceries"
+    },
+    {
+      "case_id": "S02",
+      "kind": "supported",
+      "description": "UNIQLO UK CARD",
+      "expected_category": "shopping",
+      "rationale": "Illustrative clothing retailer",
+      "predicted_category": "shopping",
+      "model_score": 0.9793291091918945,
+      "needs_review": false,
+      "display_category": "shopping",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.007632567081600428,
+        "transport": 0.005169070325791836,
+        "shopping": 0.9793291091918945,
+        "bills": 0.003672631224617362,
+        "entertainment": 0.004196660593152046
+      },
+      "logistic_prediction": "shopping"
+    },
+    {
+      "case_id": "S03",
+      "kind": "supported",
+      "description": "WATERSTONES 124",
+      "expected_category": "shopping",
+      "rationale": "Illustrative book retailer",
+      "predicted_category": "shopping",
+      "model_score": 0.9899241328239441,
+      "needs_review": false,
+      "display_category": "shopping",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.004157932009547949,
+        "transport": 0.002031377051025629,
+        "shopping": 0.9899241328239441,
+        "bills": 0.0022056964226067066,
+        "entertainment": 0.0016808626241981983
+      },
+      "logistic_prediction": "shopping"
+    },
+    {
+      "case_id": "S04",
+      "kind": "supported",
+      "description": "SPORTS DIRECT POS",
+      "expected_category": "shopping",
+      "rationale": "Illustrative sports retailer",
+      "predicted_category": "bills",
+      "model_score": 0.8647518754005432,
+      "needs_review": false,
+      "display_category": "bills",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.024455474689602852,
+        "transport": 0.06993511319160461,
+        "shopping": 0.020458312705159187,
+        "bills": 0.8647518754005432,
+        "entertainment": 0.020399240776896477
+      },
+      "logistic_prediction": "bills"
+    },
+    {
+      "case_id": "S05",
+      "kind": "supported",
+      "description": "Replacement backpack for university",
+      "expected_category": "shopping",
+      "rationale": "Explicit goods purchase",
+      "predicted_category": "bills",
+      "model_score": 0.3831431567668915,
+      "needs_review": true,
+      "display_category": "needs review",
+      "review_reason": "Low model score",
+      "scores": {
+        "groceries": 0.16693709790706635,
+        "transport": 0.10335599631071091,
+        "shopping": 0.28608936071395874,
+        "bills": 0.3831431567668915,
+        "entertainment": 0.06047440692782402
+      },
+      "logistic_prediction": "bills"
+    },
+    {
+      "case_id": "S06",
+      "kind": "supported",
+      "description": "Notebook and pens from campus store",
+      "expected_category": "shopping",
+      "rationale": "Explicit stationery purchase",
+      "predicted_category": "entertainment",
+      "model_score": 0.32945477962493896,
+      "needs_review": true,
+      "display_category": "needs review",
+      "review_reason": "Low model score",
+      "scores": {
+        "groceries": 0.14069285988807678,
+        "transport": 0.2728191316127777,
+        "shopping": 0.22220297157764435,
+        "bills": 0.03483026102185249,
+        "entertainment": 0.32945477962493896
+      },
+      "logistic_prediction": "transport"
+    },
+    {
+      "case_id": "B01",
+      "kind": "supported",
+      "description": "OCTOPUS ENERGY DD",
+      "expected_category": "bills",
+      "rationale": "Energy provider and direct debit context",
+      "predicted_category": "bills",
+      "model_score": 0.9906608462333679,
+      "needs_review": false,
+      "display_category": "bills",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.002998645883053541,
+        "transport": 0.002102295169606805,
+        "shopping": 0.0015231262659654021,
+        "bills": 0.9906608462333679,
+        "entertainment": 0.00271501112729311
+      },
+      "logistic_prediction": "bills"
+    },
+    {
+      "case_id": "B02",
+      "kind": "supported",
+      "description": "THAMES WATER SERVICES",
+      "expected_category": "bills",
+      "rationale": "Water service context",
+      "predicted_category": "bills",
+      "model_score": 0.9888849258422852,
+      "needs_review": false,
+      "display_category": "bills",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.003632341744378209,
+        "transport": 0.001627619261853397,
+        "shopping": 0.0018018173286691308,
+        "bills": 0.9888849258422852,
+        "entertainment": 0.004053300712257624
+      },
+      "logistic_prediction": "bills"
+    },
+    {
+      "case_id": "B03",
+      "kind": "supported",
+      "description": "VODAFONE LTD DD",
+      "expected_category": "bills",
+      "rationale": "Telecommunications direct debit context",
+      "predicted_category": "shopping",
+      "model_score": 0.6394743919372559,
+      "needs_review": false,
+      "display_category": "shopping",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.09831316769123077,
+        "transport": 0.08897893875837326,
+        "shopping": 0.6394743919372559,
+        "bills": 0.07694221287965775,
+        "entertainment": 0.09629132598638535
+      },
+      "logistic_prediction": "shopping"
+    },
+    {
+      "case_id": "B04",
+      "kind": "supported",
+      "description": "VIRGIN MEDIA PAYMENTS",
+      "expected_category": "bills",
+      "rationale": "Telecommunications provider context",
+      "predicted_category": "bills",
+      "model_score": 0.9954909682273865,
+      "needs_review": false,
+      "display_category": "bills",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.001602941774763167,
+        "transport": 0.0008326839888468385,
+        "shopping": 0.0006820901180617511,
+        "bills": 0.9954909682273865,
+        "entertainment": 0.0013913278235122561
+      },
+      "logistic_prediction": "bills"
+    },
+    {
+      "case_id": "B05",
+      "kind": "supported",
+      "description": "Electricity standing charge",
+      "expected_category": "bills",
+      "rationale": "Explicit utility charge",
+      "predicted_category": "shopping",
+      "model_score": 0.49031785130500793,
+      "needs_review": true,
+      "display_category": "needs review",
+      "review_reason": "Low model score",
+      "scores": {
+        "groceries": 0.049881309270858765,
+        "transport": 0.31171879172325134,
+        "shopping": 0.49031785130500793,
+        "bills": 0.09541847556829453,
+        "entertainment": 0.05266356095671654
+      },
+      "logistic_prediction": "shopping"
+    },
+    {
+      "case_id": "B06",
+      "kind": "supported",
+      "description": "Home internet monthly charge",
+      "expected_category": "bills",
+      "rationale": "Explicit household service charge",
+      "predicted_category": "bills",
+      "model_score": 0.955328106880188,
+      "needs_review": false,
+      "display_category": "bills",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.011100382544100285,
+        "transport": 0.012909055687487125,
+        "shopping": 0.00804485660046339,
+        "bills": 0.955328106880188,
+        "entertainment": 0.012617608532309532
+      },
+      "logistic_prediction": "bills"
+    },
+    {
+      "case_id": "E01",
+      "kind": "supported",
+      "description": "NETFLIX.COM",
+      "expected_category": "entertainment",
+      "rationale": "Illustrative streaming service",
+      "predicted_category": "entertainment",
+      "model_score": 0.9667990803718567,
+      "needs_review": false,
+      "display_category": "entertainment",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.01002937089651823,
+        "transport": 0.0074795265682041645,
+        "shopping": 0.007135193794965744,
+        "bills": 0.008556755259633064,
+        "entertainment": 0.9667990803718567
+      },
+      "logistic_prediction": "entertainment"
+    },
+    {
+      "case_id": "E02",
+      "kind": "supported",
+      "description": "SPOTIFY PREMIUM",
+      "expected_category": "entertainment",
+      "rationale": "Illustrative music service",
+      "predicted_category": "transport",
+      "model_score": 0.5742790699005127,
+      "needs_review": true,
+      "display_category": "needs review",
+      "review_reason": "Low model score",
+      "scores": {
+        "groceries": 0.1206374242901802,
+        "transport": 0.5742790699005127,
+        "shopping": 0.09927724301815033,
+        "bills": 0.11694278568029404,
+        "entertainment": 0.08886349946260452
+      },
+      "logistic_prediction": "transport"
+    },
+    {
+      "case_id": "E03",
+      "kind": "supported",
+      "description": "ODEON 0192",
+      "expected_category": "entertainment",
+      "rationale": "Illustrative cinema merchant",
+      "predicted_category": "entertainment",
+      "model_score": 0.9722952842712402,
+      "needs_review": false,
+      "display_category": "entertainment",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.008484198711812496,
+        "transport": 0.004288987722247839,
+        "shopping": 0.005452984478324652,
+        "bills": 0.009478573687374592,
+        "entertainment": 0.9722952842712402
+      },
+      "logistic_prediction": "entertainment"
+    },
+    {
+      "case_id": "E04",
+      "kind": "supported",
+      "description": "STEAMGAMES.COM",
+      "expected_category": "entertainment",
+      "rationale": "Illustrative game platform",
+      "predicted_category": "entertainment",
+      "model_score": 0.8752112984657288,
+      "needs_review": false,
+      "display_category": "entertainment",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.03354150056838989,
+        "transport": 0.0320349857211113,
+        "shopping": 0.012718039564788342,
+        "bills": 0.04649421200156212,
+        "entertainment": 0.8752112984657288
+      },
+      "logistic_prediction": "entertainment"
+    },
+    {
+      "case_id": "E05",
+      "kind": "supported",
+      "description": "Two seats at the theatre",
+      "expected_category": "entertainment",
+      "rationale": "Explicit leisure purchase",
+      "predicted_category": "bills",
+      "model_score": 0.285624623298645,
+      "needs_review": true,
+      "display_category": "needs review",
+      "review_reason": "Low model score",
+      "scores": {
+        "groceries": 0.12245091795921326,
+        "transport": 0.285580575466156,
+        "shopping": 0.18310503661632538,
+        "bills": 0.285624623298645,
+        "entertainment": 0.12323887646198273
+      },
+      "logistic_prediction": "transport"
+    },
+    {
+      "case_id": "E06",
+      "kind": "supported",
+      "description": "Admission to a comedy show",
+      "expected_category": "entertainment",
+      "rationale": "Explicit leisure purchase",
+      "predicted_category": "transport",
+      "model_score": 0.3016064465045929,
+      "needs_review": true,
+      "display_category": "needs review",
+      "review_reason": "Low model score",
+      "scores": {
+        "groceries": 0.23878894746303558,
+        "transport": 0.3016064465045929,
+        "shopping": 0.19185581803321838,
+        "bills": 0.12440332025289536,
+        "entertainment": 0.14334551990032196
+      },
+      "logistic_prediction": "shopping"
+    },
+    {
+      "case_id": "A01",
+      "kind": "ambiguous",
+      "description": "AMZN Mktp UK 8Q2",
+      "expected_category": "",
+      "rationale": "Merchant alone does not identify goods or service",
+      "predicted_category": "groceries",
+      "model_score": 0.22383354604244232,
+      "needs_review": true,
+      "display_category": "needs review",
+      "review_reason": "No recognised text features",
+      "scores": {
+        "groceries": 0.22383354604244232,
+        "transport": 0.1835290789604187,
+        "shopping": 0.18383628129959106,
+        "bills": 0.19623468816280365,
+        "entertainment": 0.21256645023822784
+      },
+      "logistic_prediction": "shopping"
+    },
+    {
+      "case_id": "A02",
+      "kind": "ambiguous",
+      "description": "PAYPAL PAYMENT 4928",
+      "expected_category": "",
+      "rationale": "Payment intermediary does not establish category",
+      "predicted_category": "bills",
+      "model_score": 0.9646630883216858,
+      "needs_review": false,
+      "display_category": "bills",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.013584313914179802,
+        "transport": 0.0074621266685426235,
+        "shopping": 0.004908636678010225,
+        "bills": 0.9646630883216858,
+        "entertainment": 0.009381757117807865
+      },
+      "logistic_prediction": "bills"
+    },
+    {
+      "case_id": "A03",
+      "kind": "ambiguous",
+      "description": "SUMUP CARD 1209",
+      "expected_category": "",
+      "rationale": "Payment processor does not establish category",
+      "predicted_category": "groceries",
+      "model_score": 0.3488077223300934,
+      "needs_review": true,
+      "display_category": "needs review",
+      "review_reason": "Low model score",
+      "scores": {
+        "groceries": 0.3488077223300934,
+        "transport": 0.17833666503429413,
+        "shopping": 0.14579789340496063,
+        "bills": 0.10701249539852142,
+        "entertainment": 0.2200452983379364
+      },
+      "logistic_prediction": "groceries"
+    },
+    {
+      "case_id": "A04",
+      "kind": "ambiguous",
+      "description": "APPLE.COM/BILL",
+      "expected_category": "",
+      "rationale": "Could refer to several kinds of goods or services",
+      "predicted_category": "bills",
+      "model_score": 0.8253753781318665,
+      "needs_review": false,
+      "display_category": "bills",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.039052814245224,
+        "transport": 0.050102680921554565,
+        "shopping": 0.05632578209042549,
+        "bills": 0.8253753781318665,
+        "entertainment": 0.029143303632736206
+      },
+      "logistic_prediction": "bills"
+    },
+    {
+      "case_id": "A05",
+      "kind": "ambiguous",
+      "description": "CARD PAYMENT 00017",
+      "expected_category": "",
+      "rationale": "No spending-purpose information",
+      "predicted_category": "bills",
+      "model_score": 0.9720304012298584,
+      "needs_review": false,
+      "display_category": "bills",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.008887224830687046,
+        "transport": 0.006041111424565315,
+        "shopping": 0.003885749028995633,
+        "bills": 0.9720304012298584,
+        "entertainment": 0.00915545504540205
+      },
+      "logistic_prediction": "bills"
+    },
+    {
+      "case_id": "U01",
+      "kind": "unsupported",
+      "description": "SALARY CREDIT ACME LTD",
+      "expected_category": "",
+      "rationale": "Income outside outgoing-spending scope",
+      "predicted_category": "groceries",
+      "model_score": 0.44916075468063354,
+      "needs_review": true,
+      "display_category": "needs review",
+      "review_reason": "Low model score",
+      "scores": {
+        "groceries": 0.44916075468063354,
+        "transport": 0.08660461008548737,
+        "shopping": 0.12255960702896118,
+        "bills": 0.24520204961299896,
+        "entertainment": 0.09647297114133835
+      },
+      "logistic_prediction": "groceries"
+    },
+    {
+      "case_id": "U02",
+      "kind": "unsupported",
+      "description": "REFUND ORIGINAL CARD PURCHASE",
+      "expected_category": "",
+      "rationale": "Refund outside positive-outgoing scope",
+      "predicted_category": "shopping",
+      "model_score": 0.6183373332023621,
+      "needs_review": false,
+      "display_category": "shopping",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.015290780924260616,
+        "transport": 0.017981115728616714,
+        "shopping": 0.6183373332023621,
+        "bills": 0.012523827143013477,
+        "entertainment": 0.33586686849594116
+      },
+      "logistic_prediction": "shopping"
+    },
+    {
+      "case_id": "U03",
+      "kind": "unsupported",
+      "description": "TRANSFER TO SAVINGS",
+      "expected_category": "",
+      "rationale": "Transfer is not a purchase in the five-class scheme",
+      "predicted_category": "transport",
+      "model_score": 0.716362476348877,
+      "needs_review": false,
+      "display_category": "transport",
+      "review_reason": "",
+      "scores": {
+        "groceries": 0.13441990315914154,
+        "transport": 0.716362476348877,
+        "shopping": 0.060618460178375244,
+        "bills": 0.0536445751786232,
+        "entertainment": 0.034954629838466644
+      },
+      "logistic_prediction": "transport"
+    },
+    {
+      "case_id": "U04",
+      "kind": "unsupported",
+      "description": "ATM CASH DISPENSE",
+      "expected_category": "",
+      "rationale": "Cash withdrawal does not establish spending purpose",
+      "predicted_category": "groceries",
+      "model_score": 0.2648717761039734,
+      "needs_review": true,
+      "display_category": "needs review",
+      "review_reason": "Low model score",
+      "scores": {
+        "groceries": 0.2648717761039734,
+        "transport": 0.16263777017593384,
+        "shopping": 0.14397472143173218,
+        "bills": 0.20528006553649902,
+        "entertainment": 0.22323563694953918
+      },
+      "logistic_prediction": "groceries"
+    },
+    {
+      "case_id": "U05",
+      "kind": "unsupported",
+      "description": "INTERNATIONAL EUR PURCHASE",
+      "expected_category": "",
+      "rationale": "Foreign-currency transaction outside GBP contract",
+      "predicted_category": "shopping",
+      "model_score": 0.386127769947052,
+      "needs_review": true,
+      "display_category": "needs review",
+      "review_reason": "Low model score",
+      "scores": {
+        "groceries": 0.019502846524119377,
+        "transport": 0.28857260942459106,
+        "shopping": 0.386127769947052,
+        "bills": 0.02018165960907936,
+        "entertainment": 0.28561511635780334
+      },
+      "logistic_prediction": "shopping"
+    }
+  ]
+}

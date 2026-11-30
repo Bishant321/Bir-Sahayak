@@ -1,3 +1,4 @@
 # Optional PDF export tools; use a separate documentation environment.
 reportlab==5.1.0
 Markdown==3.11.3
+pypdf==7.1.1

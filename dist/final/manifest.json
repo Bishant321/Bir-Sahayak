@@ -1,0 +1,30 @@
+[
+  {
+    "file": "studentbank_documentation.pdf",
+    "source": "docs/PORTFOLIO.md",
+    "sha256": "2a14cdbd5eb639885cb4f58187ddd10f1ab70792a33fd95f85581c952a135b8c",
+    "source_sha256": "0792d02864d786fc90f53b6c5da5a410b5d9753beb1d71f77f7aed1b6ee08dd3",
+    "source_words_after_identity": 3153
+  },
+  {
+    "file": "studentbank_reflection.pdf",
+    "source": "docs/REFLECTION.md",
+    "sha256": "5fb53eab6404ff1c3f4a29bce36aa790a7600c16f6b7980c5379875f9fa80679",
+    "source_sha256": "44b549781378f9821cfead3d74684538b1476d78df397c05b2c3599d9d46906c",
+    "source_words_after_identity": 1009
+  },
+  {
+    "file": "studentbank_AI_supporting_statement.pdf",
+    "source": "docs/AI_USE_STATEMENT.md",
+    "sha256": "9f25e908686408345d519451e0a157be66e90b8bafd5df924e853fd1a98a618d",
+    "source_sha256": "418c20cb0746cbb57569bdc978ff1efa94f62597b3cc762d4e6a9557739c25ef",
+    "source_words_after_identity": 383
+  },
+  {
+    "file": "studentbank_submission_checklist.pdf",
+    "source": "docs/SUBMISSION_CHECKLIST.md",
+    "sha256": "22118048e1f6c1a69c621d83d1b17b7f00938f6c840647517a87adb0595e17df",
+    "source_sha256": "1edc0af338f72ecb308a068696d9ccc3fde66efd3a9e472fdb7f027c1262ad01",
+    "source_words_after_identity": 393
+  }
+]

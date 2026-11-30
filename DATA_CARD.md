@@ -22,6 +22,12 @@ The repository provides its generated software and fixtures under the root MIT l
 
 The repository maintainer should version dataset changes with their generation recipe and checksum, and preserve old experiment evidence. Current dataset SHA-256: `8e15a7eea113d27d086406cb03ce2267049b9c06a99dc08474f4b37d7a4bef78`. Do not silently replace this dataset while continuing to quote its existing metrics.
 
+## Supplementary diagnostic fixture — 30 November 2026
+
+`experiments/diagnostic_cases.csv` contains 40 additional fictional descriptions authored by the AI coding assistant: 30 supported cases (six per category), five ambiguous cases and five unsupported cases. Labels reflect the stated illustrative spending context; they are not customer-validated annotations. Some merchant-only descriptions remain intrinsically uncertain, so even the supported labels represent simplified assumptions.
+
+The descriptions were frozen before this evaluation, but the author had reviewed the original generator and earlier failures. They therefore form a targeted exploratory diagnostic set, not a blind or independent real-bank benchmark. No original fixture description is repeated exactly. The released checkpoint is not tuned or replaced. Ambiguous and unsupported cases have no five-class reference label; their review behaviour is reported separately from supported-case accuracy. Protocol, checksum, predictions and results are in `experiments/final_review_20261130/`.
+
 ## Documentation basis
 
 Gebru et al. (2018, revised 2021), *Datasheets for Datasets*, proposes documenting dataset motivation, composition, creation and intended uses: https://arxiv.org/abs/1803.09010. This project-specific card was assembled after the initial implementation, on 24 November 2026; it does not imply that the original design was informed by a prior reading of that source.
