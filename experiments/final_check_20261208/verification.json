@@ -1,0 +1,97 @@
+{
+  "checked_utc": "2026-12-08T14:21:56.675002+00:00",
+  "source_revision": "5ac1a57143e7037d7a7e8df53d62af65158eb7ad",
+  "scope": "Tracked source exported with git archive and checked in a fresh temporary virtual environment on the development Mac. Dependencies installed from requirements-lock.txt and requirements-docs.txt. No application, model or assessment source changes were required.",
+  "environment": {
+    "python": "3.14.3",
+    "platform": "macOS-26.3.1-arm64-arm-64bit-Mach-O"
+  },
+  "checks": {
+    "pytest": {
+      "command": "python -m pytest -q",
+      "exit_code": 0,
+      "passed": 50,
+      "duration_seconds": 71.22,
+      "log": "tests.log"
+    },
+    "dependencies": {
+      "command": "python -m pip check",
+      "exit_code": 0,
+      "result": "No broken requirements found."
+    },
+    "python_syntax": {
+      "files_checked": 24,
+      "result": "passed"
+    },
+    "documentation_links": {
+      "scope": "README.md, DATA_CARD.md, MODEL_CARD.md and docs/*.md",
+      "missing_local_targets": []
+    },
+    "recorded_source_checksums": {
+      "files_checked": 23,
+      "result": "All match experiments/final_review_20261130/source_checksums.json."
+    },
+    "released_model_sha256": "8b027c4488374a4261aff96b177e5dfd883ae03b7934a21c31cf3776c767204c",
+    "exploration": {
+      "command": "python src/explore_data.py --output <temporary-output>/exploration",
+      "exit_code": 0,
+      "rows": 400,
+      "total_pence": 2208225,
+      "dataset_sha256": "8e15a7eea113d27d086406cb03ce2267049b9c06a99dc08474f4b37d7a4bef78"
+    },
+    "diagnostics": {
+      "command": "python src/evaluate_diagnostics.py --output <temporary-output>/diagnostics.json",
+      "exit_code": 0,
+      "cases": 40,
+      "result": "All fields match the recorded 30 November diagnostics except evaluated_utc."
+    },
+    "prediction": {
+      "command": "python src/predict.py \"Tesco weekly groceries\"",
+      "exit_code": 0,
+      "suggested_category": "groceries"
+    },
+    "assessment_pdfs": {
+      "command": "python scripts/verify_assessment.py dist/final",
+      "exit_code": 0,
+      "reports": [
+        {
+          "file": "studentbank_documentation.pdf",
+          "pages": 15,
+          "sha256": "2a14cdbd5eb639885cb4f58187ddd10f1ab70792a33fd95f85581c952a135b8c",
+          "embedded_images": 4
+        },
+        {
+          "file": "studentbank_reflection.pdf",
+          "pages": 2,
+          "sha256": "5fb53eab6404ff1c3f4a29bce36aa790a7600c16f6b7980c5379875f9fa80679",
+          "extracted_words_including_footers": 1023
+        },
+        {
+          "file": "studentbank_AI_supporting_statement.pdf",
+          "pages": 1,
+          "sha256": "9f25e908686408345d519451e0a157be66e90b8bafd5df924e853fd1a98a618d"
+        },
+        {
+          "file": "studentbank_submission_checklist.pdf",
+          "pages": 2,
+          "sha256": "22118048e1f6c1a69c621d83d1b17b7f00938f6c840647517a87adb0595e17df"
+        }
+      ]
+    },
+    "assessment_zip": {
+      "path": "dist/final/studentbank_assessment_pack.zip",
+      "integrity": "passed"
+    },
+    "credential_pattern_scan": {
+      "scope": "Tracked text exports; private-key headers and common GitHub/OpenAI token patterns. This is not a comprehensive secret audit.",
+      "matching_files": []
+    },
+    "git_diff_check": "passed"
+  },
+  "limitations": [
+    "The original workspace virtual environment stalled during imports; validation used a fresh temporary environment.",
+    "No new listening, participant, hardware or other-platform testing was performed.",
+    "Personalised submission files, identity details, local backups and virtual environments remain excluded by the existing Git ignore rules.",
+    "The official university AI declaration and assessment upload remain the student's responsibility."
+  ]
+}
