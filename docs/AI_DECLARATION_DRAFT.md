@@ -1,5 +1,7 @@
 # AI-use supporting statement
 
+**Individual project by Bishant Gharti Chhetri**
+
 **Not the university's official declaration form. Not signed.** Transfer verified information into the form provided by myUCA. Check the institutional policy and required fields before submission.
 
 {{STUDENT_DETAILS}}

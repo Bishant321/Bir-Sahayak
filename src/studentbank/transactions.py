@@ -1,3 +1,4 @@
+# Individual project by Bishant Gharti Chhetri
 """CSV validation and exact monetary calculations; no model or network access."""
 import csv
 from datetime import date

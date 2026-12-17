@@ -1,5 +1,7 @@
 # StudentBank spending classifier — model card
 
+**Individual project by Bishant Gharti Chhetri**
+
 ## Purpose and status
 
 A coursework prototype that suggests one of five spending categories from a fictional UK transaction description. It supports a visual dashboard and deterministic spoken GBP summary. It is not a bank integration, general financial adviser, fraud detector or a validated accessibility aid. The physical Raspberry Pi gadget remains untested.

@@ -1,3 +1,4 @@
+# Individual project by Bishant Gharti Chhetri
 import hashlib
 import os
 

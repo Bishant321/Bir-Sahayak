@@ -1,3 +1,4 @@
+# Individual project by Bishant Gharti Chhetri
 import json
 
 from assistant.config import ROOT

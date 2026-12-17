@@ -1,3 +1,4 @@
+# Individual project by Bishant Gharti Chhetri
 """Conservative SELECT validation and resource-limited local execution."""
 import json
 from threading import Timer

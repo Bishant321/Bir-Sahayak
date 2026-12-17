@@ -1,3 +1,4 @@
+# Individual project by Bishant Gharti Chhetri
 import json
 
 import numpy as np

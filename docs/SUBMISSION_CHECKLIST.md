@@ -1,5 +1,7 @@
 # StudentBank — submission checklist
 
+**Individual project by Bishant Gharti Chhetri**
+
 FGCT6020 — Artificial Intelligence and Creativity. Prepared 30 November 2026 from the supplied assessment brief, pages 1–5.
 
 ## Files to submit

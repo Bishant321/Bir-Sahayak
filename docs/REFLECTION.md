@@ -1,5 +1,7 @@
 # StudentBank — reflective commentary
 
+**Individual project by Bishant Gharti Chhetri**
+
 {{STUDENT_DETAILS}}
 
 AI-assisted commentary based on the implemented project and recorded evidence. Development assistance is disclosed below and in the accompanying AI-use statement.

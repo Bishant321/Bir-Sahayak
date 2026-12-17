@@ -1,5 +1,7 @@
 # User study protocol (planned, not yet conducted)
 
+**Individual project by Bishant Gharti Chhetri**
+
 Recruit 10–15 consenting adult participants with varied data experience. Explain the study, the data sent to Anthropic, and their right to stop. Use only the supplied synthetic sales data. Record participant IDs, not names; obtain any course-required ethical approval before recruitment.
 
 Give each participant the same task sheet. Counterbalance task order where possible and record previous spreadsheet/programming experience. Do not teach specific prompt wording before the first attempt.

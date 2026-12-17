@@ -1,3 +1,4 @@
+# Individual project by Bishant Gharti Chhetri
 """Check exported PDF integrity, required sections and reflection length."""
 import argparse
 import hashlib

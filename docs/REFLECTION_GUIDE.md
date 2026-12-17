@@ -1,5 +1,7 @@
 # StudentBank reflection guide — not a completed submission
 
+**Individual project by Bishant Gharti Chhetri**
+
 FGCT6020 requires a reflection of no more than 1,200 words, or a 7–8 minute recorded video. This guide contains prompts, not claims about the student's thoughts or learning. Write the final commentary in your own voice and check the university's AI guidance. A generated personal narrative would not establish your experience.
 
 Suggested written target: **1,150 words**, leaving 50 words of margin. The allocations below sum to 1,150. Confirm any rules about references and word counting on myUCA; the supplied brief does not specify those details.

@@ -1,3 +1,4 @@
+# Individual project by Bishant Gharti Chhetri
 """Capture real app screens using an isolated browser; never autoplay audio."""
 import argparse
 from datetime import datetime, timezone

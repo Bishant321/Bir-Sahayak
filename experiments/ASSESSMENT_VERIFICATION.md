@@ -1,5 +1,7 @@
 # Assessment verification — 24 November 2026
 
+**Individual project by Bishant Gharti Chhetri**
+
 ## Clean checkout and environment
 
 Source revision: `b1a55e370f540dd93a034799a8de452d995e4c7a`. A fresh local `git clone --no-hardlinks` was used with a newly created venv and dependencies installed from `requirements-lock.txt`. Python 3.14.3, macOS 26.3.1 ARM64. The environment did not inherit system site-packages. This was the same physical computer, not a classmate's machine or a Windows/Linux/Pi test.

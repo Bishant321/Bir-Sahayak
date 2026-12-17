@@ -1,5 +1,7 @@
 # Final verification — 30 November 2026
 
+**Individual project by Bishant Gharti Chhetri**
+
 ## Environment and software checks
 
 A fresh Python 3.14 virtual environment was created on the development Mac and populated from `requirements-lock.txt` and `requirements-docs.txt`. It is separate from the earlier environments, whose files were incomplete or stalled on import. This run uses the current workspace, not a new clone or another computer. The existing GitHub/local source revision before finalisation was `a8cdb3b961a4b1b8f9631a745bdf5db7875c005b`; uncommitted finalisation changes were tested and subsequently saved in Git. Exact packages, platform, command results and source hashes accompany this report.

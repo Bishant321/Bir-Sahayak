@@ -1,5 +1,7 @@
 # Bir Sahayak · AI Data Engineering Assistant
 
+**Individual project by Bishant Gharti Chhetri**
+
 FGCT6020 – Artificial Intelligence and Creativity
 
 A Streamlit application for inspecting, cleaning and querying CSV datasets. Claude selects declared tools; pandas and DuckDB calculate the results. The interface exposes the actual tool results, SQL and change history alongside the model's explanation.

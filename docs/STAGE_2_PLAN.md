@@ -1,5 +1,7 @@
 # Stage 2 — computer voice preview and planned physical gadget
 
+**Individual project by Bishant Gharti Chhetri**
+
 The computer prototype generates offline WAV speech from verified totals, with explicit generation, browser playback, pause/seek controls, audio download and a matching transcript. Device volume provides mute/volume adjustment. Speech uses macOS `say`, with an eSpeak adapter for later Linux testing. Missing engines, generation failures and timeouts are handled. A changed summary clears the previous audio. No Raspberry Pi or OLED has been connected; audible delivery and pronunciation still require listening tests.
 
 1. Record the actual Raspberry Pi model, OS, Python version and connected speaker. Verify PyTorch/CPU compatibility on that device; the current installation was tested on macOS ARM64, not a Pi.

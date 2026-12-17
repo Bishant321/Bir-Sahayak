@@ -1,5 +1,7 @@
 # StudentBank — reflective commentary draft
 
+**Individual project by Bishant Gharti Chhetri**
+
 **AI-assisted working draft. Review for personal accuracy before submission.** {{STUDENT_DETAILS}} This commentary is grounded in recorded project evidence; it does not claim unrecorded personal learning, participant feedback or hardware testing. The student should revise it to reflect their own understanding and contribution. This notice is not part of the proposed commentary.
 
 ## Creative intention and scope

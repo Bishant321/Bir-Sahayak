@@ -1,3 +1,4 @@
+# Individual project by Bishant Gharti Chhetri
 """Evaluate a frozen, assistant-authored diagnostic set without updating the model.
 
 These are fictional probes authored after earlier failures were known. They are

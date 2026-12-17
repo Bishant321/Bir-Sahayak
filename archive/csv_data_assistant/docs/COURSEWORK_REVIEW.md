@@ -1,5 +1,7 @@
 # Coursework review — AI Data Engineering Assistant
 
+**Individual project by Bishant Gharti Chhetri**
+
 Reviewed on 18 November 2026 against the supplied FGCT6020 teaching materials, project report template, your project proposal, and the current working directory.
 
 **Verdict: the implementation substantially covers the proposed application, but the available submission evidence is incomplete.** The main gaps are a completed report and LLM-use disclosure, live AI evaluation, documented research iterations, participant evidence, and a committed project. A numerical serialisation defect also needs correction before claiming reliable numerical outputs.

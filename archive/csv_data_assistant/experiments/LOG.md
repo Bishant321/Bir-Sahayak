@@ -1,5 +1,7 @@
 # Experiment log
 
+**Individual project by Bishant Gharti Chhetri**
+
 ## 2026-11-18 — Initial local implementation and baseline
 
 Environment: macOS ARM64, Python 3.14.3. Dependency versions are pinned in `requirements.txt`; generated evaluation reports also capture the relevant package versions and configuration. Synthetic fixtures only. No participant data or live Anthropic requests were used.

@@ -1,3 +1,4 @@
+# Individual project by Bishant Gharti Chhetri
 """Offline speech from verified summary values; no bank data or network calls."""
 from datetime import date
 from pathlib import Path

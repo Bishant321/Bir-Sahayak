@@ -1,5 +1,7 @@
 # StudentBank experiment log
 
+**Individual project by Bishant Gharti Chhetri**
+
 ## 18 November 2026 — Stage 1 baseline
 
 **Question:** How does a small PyTorch network compare with a majority baseline and logistic regression on synthetic spending descriptions from held-out merchant groups?

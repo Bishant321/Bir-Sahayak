@@ -1,5 +1,7 @@
 # StudentBank coursework review — 25 November 2026
 
+**Individual project by Bishant Gharti Chhetri**
+
 ## Review basis and scope
 
 This review covers all 26 named coursework resources: 16 PDFs, six Word documents, three PowerPoint slide decks and the CNN notebook. The table below is the definitive file inventory. The supplied FGCT6020 assessment brief governs the final portfolio structure. Teaching exercises and the earlier CSV-assistant proposal are supporting context, not additional compulsory features of the revised StudentBank application. Original files remain in Downloads; they are not redistributed in the project.

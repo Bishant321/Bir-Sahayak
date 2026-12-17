@@ -1,3 +1,4 @@
+# Individual project by Bishant Gharti Chhetri
 from types import SimpleNamespace
 
 import anthropic

@@ -1,5 +1,7 @@
 # StudentBank — suggested reflection questions and answers
 
+**Individual project by Bishant Gharti Chhetri**
+
 AI-assisted draft based on the recorded project, prepared 25 November 2026. These answers explain the work; they do not certify personal learning or independent coding. Review before using them in a submission or presentation.
 
 {{STUDENT_DETAILS}}

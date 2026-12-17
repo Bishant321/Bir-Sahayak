@@ -1,3 +1,4 @@
+# Individual project by Bishant Gharti Chhetri
 """StudentBank dashboard and offline voice preview; no API key needed."""
 import hashlib
 import json

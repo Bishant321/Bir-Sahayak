@@ -1,3 +1,4 @@
+# Individual project by Bishant Gharti Chhetri
 """Profile the fictional fixture and export three offline exploratory charts."""
 import argparse
 from datetime import datetime, timezone

@@ -1,3 +1,4 @@
+# Individual project by Bishant Gharti Chhetri
 """Summarise repeated training while checking that data and partitions match."""
 import hashlib
 from pathlib import Path

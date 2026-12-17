@@ -1,5 +1,7 @@
 # StudentBank AI Smart Financial Assistant
 
+**Individual project by Bishant Gharti Chhetri**
+
 FGCT6020 — Artificial Intelligence and Creativity
 
 ## Final assessment pack — 30 November 2026

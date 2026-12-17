@@ -1,5 +1,7 @@
 # Planned interaction evaluation — no participant results yet
 
+**Individual project by Bishant Gharti Chhetri**
+
 ## Question
 
 Does a visual-plus-spoken summary help participants correctly interpret fictional spending compared with the same visual summary alone? A generated WAV and passing unit tests do not answer this question.

@@ -1,3 +1,4 @@
+# Individual project by Bishant Gharti Chhetri
 """Reproducible teaching fixture, not a simulation validated against real banking."""
 import csv
 from datetime import date, timedelta

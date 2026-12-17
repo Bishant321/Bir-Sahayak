@@ -1,3 +1,4 @@
+# Individual project by Bishant Gharti Chhetri
 import pytest
 
 from studentbank.transactions import load_transactions, parse_pence, pounds, summarise

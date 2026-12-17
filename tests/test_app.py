@@ -1,3 +1,4 @@
+# Individual project by Bishant Gharti Chhetri
 from streamlit.testing.v1 import AppTest
 
 from studentbank.settings import ROOT

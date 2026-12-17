@@ -1,3 +1,4 @@
+# Individual project by Bishant Gharti Chhetri
 """Export assessment documents while preserving attribution and evidence limits."""
 from functools import partial
 from html import escape

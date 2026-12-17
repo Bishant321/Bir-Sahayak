@@ -1,3 +1,4 @@
+# Individual project by Bishant Gharti Chhetri
 from io import BytesIO
 import subprocess
 import wave
